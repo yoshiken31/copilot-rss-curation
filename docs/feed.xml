@@ -5,7 +5,39 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 28 Nov 2026 01:57:23 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 18:08:58 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.11.29 03:08　新規4件、チェック4件、通過3件、リクエスト4回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-11-29T0308</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261128T180858Z</guid>
+      <pubDate>Sat, 28 Nov 2026 18:09:58 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：296件&lt;/p&gt;&lt;p&gt;新規件数：4件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝⚙️ Microsoft 365 Copilotで Skill が使えない環境でも無理くり Skill を使ったろうやないか！</title>
+      <link>https://qiita.com/yuyanz/items/293c2da6563e53cce85d?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/yuyanz/items/293c2da6563e53cce85d?via=curation</guid>
+      <pubDate>Sat, 28 Nov 2026 18:08:58 +0000</pubDate>
+      <category>MDファイル運用／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; OneDrive上のファイルとカスタム指示を組み合わせて疑似的にSkill機能を再現する手順がわかる。Microsoft 365 Copilotの応答を自分好みにカスタマイズしたい場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに Skill、便利ですよね ただ、普段の仕事で使うMicrosoft 365 CopilotくんでもSkillを使いたい！と思っても、環境によってはSkill機能が使えないこともあるかと思います。 じゃあどうするか・・・。 毎回、OneDrive上のSkillを探...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ How to Create and Reuse Custom Templates in Microsoft Planner</title>
+      <link>https://qiita.com/perumal-apps4pro/items/047b396e03cfaad788bd?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/perumal-apps4pro/items/047b396e03cfaad788bd?via=curation</guid>
+      <pubDate>Sat, 28 Nov 2026 18:08:58 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft Plannerのカスタムテンプレート作成手順と制限事項がわかるため、定型業務の横展開や初期設定の効率化に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;If your team repeatedly creates the same Planner structure for onboarding, campaigns, or operational work, rebuilding buckets, tasks, an...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ SMS・音声認証しか持たないユーザーを Graph PowerShell で抽出する（Entra ID）</title>
+      <link>https://qiita.com/rocomoco99/items/004b4cf31273315db38a?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/rocomoco99/items/004b4cf31273315db38a?via=curation</guid>
+      <pubDate>Sat, 28 Nov 2026 18:08:58 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Graph PowerShellを活用してSMS・音声認証のみのユーザーを抽出する手順とスクリプトがわかり、Entra IDの認証方式移行を進める場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;やりたいこと Entra ID の Microsoft 提供の SMS・音声認証は、2027 年 2 月 1 日から廃止が始まります（グローバル管理者と外部ユーザーは 2027 年 7 月 1 日）。その前に、「電話（SMS・音声）しか認証方法を登録していないユーザー」を...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.11.28 10:57　新規5件、チェック4件、通過0件、リクエスト1回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-11-28T1057</link>
