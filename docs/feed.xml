@@ -5,7 +5,39 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 28 Nov 2026 18:08:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:57:38 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.11.29 10:57　新規5件、チェック5件、通過3件、リクエスト4回（再試行1回）</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-11-29T1057</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261129T015738Z</guid>
+      <pubDate>Sun, 29 Nov 2026 01:58:38 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：1回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：295件&lt;/p&gt;&lt;p&gt;新規件数：5件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ 業務自動化のツール選びで失敗する前に書き出す3つの問い——CopilotとPower Automateを選ぶ前に整理すること（2026年）</title>
+      <link>https://zenn.dev/sidejob/articles/a1b1444db8ed6dd08?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/sidejob/articles/a1b1444db8ed6dd08?via=curation</guid>
+      <pubDate>Sun, 29 Nov 2026 01:57:38 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft 365 CopilotとPower Automateの選定基準や棲み分けが分かり、導入検討時やツール選定の場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;大企業でCopilotとPower Automateの社内展開を担当して、200人以上に使ってもらう環境を整えてきた。その過程で「どちらを使えばよいか」という相談を何度も受けてきた。 導入してから「思っていたのと違う」と言われるケースのほとんどは、ツールを選ぶ前に整理できていなかった問いがある。3つの問いに答えるだけで、道具選びで詰まる確率がかなり下がると経験から感じている。 なお、この記事は「どちらのツールが優れているか」を比べるものではない。「自分たちの状況でどちらが合っているか」を判断するための整理の枠組みを提供するものだ。 最初に整理するのは、ツールを実際に操作する人がどのくらい...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ Copilot社内展開後に問い合わせが増えた3パターン——原因と担当者の対応策（2026年）</title>
+      <link>https://qiita.com/Sidejob/items/eb5c192bf02125bd7324?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Sidejob/items/eb5c192bf02125bd7324?via=curation</guid>
+      <pubDate>Sun, 29 Nov 2026 01:57:38 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft 365 Copilotの社内展開時に発生した問い合わせ増加の原因と対応策が分かり、導入後のトラブルシューティングやヘルプデスク体制の構築に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;大企業でCopilotの社内展開を担当している。展開して3ヶ月で、問い合わせの件数が増えた。正直、最初は「失敗？」と感じた。 この記事では、問い合わせが増えた原因を3パターンに整理し、それぞれに対して実際にやった対応を書く。 この記事で分かること： 展開後の問い合わせ増...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ Copilot検証 第4回：Copilot Studio で作って配る（Phase 3）</title>
+      <link>https://zenn.dev/uniale/articles/19c0584f93589f?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/uniale/articles/19c0584f93589f?via=curation</guid>
+      <pubDate>Sun, 29 Nov 2026 01:57:38 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot Studioでのエージェント作成からTeams・M365への配布・検証手順がわかり、社内Q&amp;amp;Aボットの構築場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;この記事は連載「Business Standard + Copilot でどこまでできるか」の第4回です。 シリーズ目次： 第1回：始める前に課金の仕組みを確認した話（Phase 0） 第2回：ユーザー側の実力 — Copilot Chat とアプリ内 Copilot（Phase 1） 第3回：Researcher と Analyst（Phase 2） 第4回：Copilot Studio で作って配る（Phase 3）← 本記事 第5回：管理者側から見た Copilot（Phase 4） 第6回：Ignite の未来を自宅テナントで触る（Frontier / Agent 365） 最終...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.11.29 03:08　新規4件、チェック4件、通過3件、リクエスト4回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-11-29T0308</link>

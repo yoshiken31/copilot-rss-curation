@@ -204,10 +204,10 @@
   },
   {
     "date": "2026-11-29",
-    "input": 4,
+    "input": 5,
     "accepted": 3,
     "calls": 4,
-    "retries": 0,
+    "retries": 1,
     "aborted": false
   }
 ]
