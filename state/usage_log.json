@@ -213,8 +213,8 @@
   {
     "date": "2026-11-30",
     "input": 5,
-    "accepted": 1,
-    "calls": 3,
+    "accepted": 0,
+    "calls": 1,
     "retries": 0,
     "aborted": false
   }
