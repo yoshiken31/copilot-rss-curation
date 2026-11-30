@@ -5,7 +5,31 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 01:57:06 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:09:29 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.01 03:09　新規14件、チェック14件、通過2件、リクエスト3回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-01T0309</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261130T180929Z</guid>
+      <pubDate>Mon, 30 Nov 2026 18:10:29 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：286件&lt;/p&gt;&lt;p&gt;新規件数：14件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ Copilot Studio × Teams「返答が来ない」を現場で確かめた：チャンネル・認証・テナントの3か所（2026年）</title>
+      <link>https://qiita.com/Sidejob/items/d8533e0786c667e4deb8?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Sidejob/items/d8533e0786c667e4deb8?via=curation</guid>
+      <pubDate>Mon, 30 Nov 2026 18:09:29 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot StudioとTeams連携で返答がない場合の切り分け手順と確認ポイントがわかり、社内展開時のトラブルシューティングに使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事で分かること： Copilot StudioのTeams連携で「返答が届かない」ときに確認すべき場所 Copilot Studio側・Teams側・Microsoft 365認証側それぞれのチェックポイント 社内展開後に実際によくあった問題パターンと対処 ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 6週間の見積もりが1.5週間に——Microsoft Intuneが.NET 8移行で「AIに記憶を持たせなかった」3つのファイル</title>
+      <link>https://zenn.dev/soliperse/articles/8bf3dedd483c25?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/soliperse/articles/8bf3dedd483c25?via=curation</guid>
+      <pubDate>Mon, 30 Nov 2026 18:09:29 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; AIエージェントによるレガシー移行で、3つのMarkdownファイルを活用して見積もり期間を75%短縮する具体的な手順がわかり、大規模なコード移行の場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;AIエージェントにレガシー移行を任せて、翌日セッションを開き直したら、昨日の分析が上書きされていた——。そんな経験はないでしょうか。 Microsoftの端末管理サービスIntuneのエンジニアが2026年10月に公開した移行記は、まさにこの問題への答えです。結論は「状態はAIに持たせず、人が持つ」。そのための仕組みが、リポジトリに置いた3つのMarkdownファイルでした。 対象：Intuneのデバイス登録（エンロールメント）を支えるPaaSサービス 移行：.NET Framework 4.7.2 → .NET 8、あわせて非AKSのホスティング基盤 → Azure Kubernete...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.11.30 10:57　新規6件、チェック5件、通過0件、リクエスト1回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-11-30T1057</link>
