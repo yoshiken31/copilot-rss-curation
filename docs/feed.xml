@@ -5,7 +5,23 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:09:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:57:11 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.01 10:57　新規5件、チェック5件、通過1件、リクエスト2回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-01T1057</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261201T015711Z</guid>
+      <pubDate>Tue, 01 Dec 2026 01:58:11 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：295件&lt;/p&gt;&lt;p&gt;新規件数：5件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ Copilot Studio エージェント展開で承認に1か月、どこで詰まったか</title>
+      <link>https://qiita.com/Sidejob/items/2ccfcc22b9a22d4c51f7?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Sidejob/items/2ccfcc22b9a22d4c51f7?via=curation</guid>
+      <pubDate>Tue, 01 Dec 2026 01:57:11 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot Studioのエージェント展開で発生する承認遅延の原因と対策がわかり、社内システム導入や組織調整の場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;承認依頼を出してから4週間後に、担当部署からメッセージが届いた。「追加の説明資料をご用意いただけますか」。技術的な構成は完成していた段階だったので、正直なところ動揺した。接続テストも通っていたし、パイロット環境での動作確認も終わっていた。それでも本番への移行は、ここからさら...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.01 03:09　新規14件、チェック14件、通過2件、リクエスト3回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-01T0309</link>
