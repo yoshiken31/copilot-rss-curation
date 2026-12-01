@@ -5,7 +5,63 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:57:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:09:02 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.02 03:09　新規24件、チェック24件、通過6件、リクエスト13回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-02T0309</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261201T180902Z</guid>
+      <pubDate>Tue, 01 Dec 2026 18:10:02 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：276件&lt;/p&gt;&lt;p&gt;新規件数：24件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️📱 SharePointの60超の操作をAIへ！Work IQ MCPの権限・導入・従量課金を整理</title>
+      <link>https://qiita.com/phamxuanquyen22/items/67b0b69d8821b1599afe?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/phamxuanquyen22/items/67b0b69d8821b1599afe?via=curation</guid>
+      <pubDate>Tue, 01 Dec 2026 18:09:02 +0000</pubDate>
+      <category>DX業務自動化／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Work IQ MCPを用いたSharePoint操作の権限設定や導入手順がわかるため、社内エージェントの機能拡張を検討する場面で役立つ。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;執筆している2026年12月1日時点の情報です。SharePoint tools in Work IQはパブリックプレビューのため、最新情報は必ず公開情報（本記事末尾の参考リンク）もあわせてご確認ください。 本稿は公式の公開情報を整理したものです。MCP接続、権限の付与、...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ Teamsの逐次通訳と同時通訳は何が違う？主催者の条件・別課金・会議の進め方</title>
+      <link>https://qiita.com/phamxuanquyen22/items/32c8c062d6df6719e756?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/phamxuanquyen22/items/32c8c062d6df6719e756?via=curation</guid>
+      <pubDate>Tue, 01 Dec 2026 18:09:02 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Teamsの同時通訳と逐次通訳の違いやライセンス・課金条件がわかり、多言語での会議設計や導入検討の場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;執筆している2026年12月1日時点の情報です。TeamsのInterpreter agentは機能・提供条件が更新されるため、最新情報は必ず公開情報（本記事末尾の参考リンク）もあわせてご確認ください。 本稿は公式の公開情報を整理したものです。会議での通訳、ライセンス判定...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ TeamsのAIが電話を一次対応！Intelligent Call Delegationの設定・課金・英語UIの注意点</title>
+      <link>https://qiita.com/phamxuanquyen22/items/8e5750c452369f4859d5?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/phamxuanquyen22/items/8e5750c452369f4859d5?via=curation</guid>
+      <pubDate>Tue, 01 Dec 2026 18:09:02 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; TeamsのAI電話一次対応機能の設定手順と課金・利用条件がわかり、検証や導入検討の場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;執筆している2026年12月1日時点の情報です。TeamsのIntelligent Call Delegationはパブリックプレビューのため、最新情報は必ず公開情報（本記事末尾の参考リンク）もあわせてご確認ください。 本稿は公式の公開情報を整理したものです。着信応答、B...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ 物流現場でAI人材を内製育成、手順書を公開 - LOGISTICS TODAY</title>
+      <link>https://www.logi-today.com/1027496?via=curation</link>
+      <guid isPermaLink="true">https://www.logi-today.com/1027496?via=curation</guid>
+      <pubDate>Tue, 01 Dec 2026 18:09:02 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; 物流現場におけるAIエージェントの構築や人材育成の進め方がわかり、業務効率化やチャットボット構築を検討する場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: www.logi-today.com&lt;/p&gt;&lt;p&gt;AIworker（東京都港区）は1日、物流会社向けの「Copilotで進める社内 ... 資料にはエージェントビルダーと Copilot Studio の使い分けに加え、物流拠点 ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ 主役はExcel♪～SharePointでのダッシュボード化とPowerAutomateでの自動化～</title>
+      <link>https://zenn.dev/idnet/articles/19631e39caa543?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/idnet/articles/19631e39caa543?via=curation</guid>
+      <pubDate>Tue, 01 Dec 2026 18:09:02 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; SharePointとPower Automateを用いてCSVをExcelダッシュボードに自動連携しTeamsで共有する手順がわかり、社内の情報共有基盤の構築や定型業務の自動化に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;きっかけは、Microsoft 365 Copilotの活用方法を調べる中で、SharePointがMicrosoft 365の情報共有基盤として重要だと分かってきたことです。 それまでSharePointには「ファイルを置く場所」という印象を持っていました。しかし、ファイルを保存するだけでなく、情報を蓄積し、整理し、社内へ見せるための基盤としても使えます。 そこで思い出したのが、Teamsで毎月共有していた社内システムの利用状況CSVでした。 CSVを共有するだけでなく、SharePointを起点に、もう少し見やすく、過去の推移も確認できる共有方法にできないか。 その検討を進めた結果、...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ Microsoft 365のパスワードリセット、Graph PowerShellなら数行。安全に扱うコツとエラー対処まとめ</title>
+      <link>https://qiita.com/itbibouroku/items/38186c971c777a23e25e?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/itbibouroku/items/38186c971c777a23e25e?via=curation</guid>
+      <pubDate>Tue, 01 Dec 2026 18:09:02 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft Graph PowerShellを使ったパスワード一括リセットの手順とエラー対処がわかり、管理者業務の効率化に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに 「パスワードを忘れました」「再発行してください」——Microsoft 365管理者なら、何度も対応してきた依頼だと思います。管理センターから1人ずつ操作するのは簡単ですが、入社・異動時の一斉再発行など件数が増えると手間がかかります。 Microsoft Gra...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.01 10:57　新規5件、チェック5件、通過1件、リクエスト2回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-01T1057</link>
