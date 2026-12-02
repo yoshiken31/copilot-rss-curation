@@ -5,7 +5,31 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 01:57:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:09:21 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.03 03:09　新規8件、チェック8件、通過2件、リクエスト3回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-03T0309</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261202T180921Z</guid>
+      <pubDate>Wed, 02 Dec 2026 18:10:21 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：292件&lt;/p&gt;&lt;p&gt;新規件数：8件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝⚙️ Microsoft Copilotへのダメ出しを、次の仕事に活かす仕組みがとてもよかった</title>
+      <link>https://qiita.com/yuyanz/items/157311f02ee40910fc22?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/yuyanz/items/157311f02ee40910fc22?via=curation</guid>
+      <pubDate>Wed, 02 Dec 2026 18:09:21 +0000</pubDate>
+      <category>MDファイル運用／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilotへの指摘をMicrosoft Listsに蓄積し、カスタム指示やLinterに反映して再発防止に活かす手順がわかり、業務でのプロンプト運用や品質改善に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに Copilotに日程調整メールを書いてもらう。 ⇒「あ、候補日には曜日も入れてほしい」とダメ出しをする。 ⇒その場では直る。 ⇒次に別のチャットでメールを頼んだ際、また同じことを指摘する。 ・・・面倒ですよね。 これを解決する方法の１つとして、「いいなぁ」と思っ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 専門機能ごとにエージェントを作るべきか？ Microsoft Agent Framework（MAF） で単一エージェント＋Skillsとマルチエージェントを比較する</title>
+      <link>https://blog.jbs.co.jp/entry/2026/12/02/135529?via=curation</link>
+      <guid isPermaLink="true">https://blog.jbs.co.jp/entry/2026/12/02/135529?via=curation</guid>
+      <pubDate>Wed, 02 Dec 2026 18:09:21 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft Agent Frameworkを用いた単一エージェントとマルチエージェントの比較やPythonサンプルが分かり、AIエージェントの設計や機能分割を検討する場面で役立ちます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: blog.jbs.co.jp&lt;/p&gt;&lt;p&gt;AIエージェントに任せたい仕事が増えてくると、「1つのエージェントに機能を追加するか、役割ごとにエージェントを分けるか」という設計に迷うことがあります。 役割を分けることで、それぞれの責任範囲を明確にしやすくなります。一方で、エージェント間で何を引き継ぐか、どの順序で実行するかといった設計も必要です。タスク別の指示を整理したいだけなのか、それとも独立したコンテキストで処理させたいのかによって、適した構成は変わります。 この記事では、Microsoft Agent Framework（以下、MAF）を使い、次の3構成を比較する方法を紹介します。 単一エージェント＋全指示：タスク別の指示を最初から&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.02 10:57　新規8件、チェック8件、通過0件、リクエスト2回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-02T1057</link>
