@@ -5,7 +5,15 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 18:09:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:57:24 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.02 10:57　新規8件、チェック8件、通過0件、リクエスト2回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-02T1057</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261202T015724Z</guid>
+      <pubDate>Wed, 02 Dec 2026 01:58:24 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：292件&lt;/p&gt;&lt;p&gt;新規件数：8件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.02 03:09　新規24件、チェック24件、通過6件、リクエスト13回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-02T0309</link>
