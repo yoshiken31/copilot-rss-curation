@@ -5,7 +5,31 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 01:57:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:09:18 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.04 03:09　新規15件、チェック15件、通過2件、リクエスト3回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-04T0309</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261203T180918Z</guid>
+      <pubDate>Thu, 03 Dec 2026 18:10:18 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：285件&lt;/p&gt;&lt;p&gt;新規件数：15件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 Copilot Chat にもスキルが来たので エージェントとスキルの使い分けを整理してみる</title>
+      <link>https://qiita.com/Takashi_Masumori/items/fe06fe3d29959baf4480?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Takashi_Masumori/items/fe06fe3d29959baf4480?via=curation</guid>
+      <pubDate>Thu, 03 Dec 2026 18:09:18 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot Chatにおけるエージェントとスキルの使い分け、およびプロンプトからスキルを作成して月次報告業務に適用する手順がわかり、個人用の業務効率化を進める場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに Microsoft 365 Copilot Chat（以下、Copilot Chat）でスキルが使えるようになりました。SKILL.md か ZIP をアップロードするか、チャットの中で作ることができます。 チャットの中で頼むと、以下のようにスキルが作られます。...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ SharePoint × Copilotを実際に触ってみた！ナレッジベース、リスト、ダッシュボードまで作ってみる</title>
+      <link>https://qiita.com/junko105106/items/e1709e4f50a4041c6cda?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/junko105106/items/e1709e4f50a4041c6cda?via=curation</guid>
+      <pubDate>Thu, 03 Dec 2026 18:09:18 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; SharePointでのナレッジベース作成や、自然言語によるリストおよびダッシュボードの構築手順がわかる。Microsoft 365 Copilotを活用して社内ポータルやリスト管理を効率化したい場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;SharePoint × Copilotを実際に触ってみた！ナレッジベース、リスト、ダッシュボードまで作ってみる SharePointとCopilotの組み合わせが面白そうだったので、自分の「ほそじゅんAIラジオ」のSharePointサイトで実際に試してみました。 今回...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.03 10:57　新規9件、チェック9件、通過2件、リクエスト3回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-03T1057</link>
