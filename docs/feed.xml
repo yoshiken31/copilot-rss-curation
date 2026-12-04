@@ -5,7 +5,23 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:09:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:57:16 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.04 10:57　新規5件、チェック5件、通過1件、リクエスト3回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-04T1057</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261204T015716Z</guid>
+      <pubDate>Fri, 04 Dec 2026 01:58:16 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：295件&lt;/p&gt;&lt;p&gt;新規件数：5件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ DataverseにPower Automateから爆速で複数行を一括追加する</title>
+      <link>https://qiita.com/DaddyDaddy/items/c97d6ee0913cd08f012a?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/DaddyDaddy/items/c97d6ee0913cd08f012a?via=curation</guid>
+      <pubDate>Fri, 04 Dec 2026 01:57:16 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Power AutomateからDataverseへ複数行を一括追加する具体的なHTTPリクエストの手順と処理速度の比較が分かり、Power Platformでの処理効率化の場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;Power Platform環境のDataverseは、Power Automate から扱う場合、有償ライセンスがないと利用できないものの、ソリューションに含めてその中でPower Automateからテーブル名指定をしておくと、本番環境にエクスポートしたときにちゃんと本...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.04 03:09　新規15件、チェック15件、通過2件、リクエスト3回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-04T0309</link>
