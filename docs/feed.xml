@@ -5,7 +5,55 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 01:57:16 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 18:09:13 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.05 03:09　新規18件、チェック18件、通過5件、リクエスト6回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-05T0309</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261204T180913Z</guid>
+      <pubDate>Fri, 04 Dec 2026 18:10:13 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：282件&lt;/p&gt;&lt;p&gt;新規件数：18件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️🪙 情シス向け AI導入チェックリスト：最低限押さえておきたい5つのポイント</title>
+      <link>https://zenn.dev/orcado_tsubasa/articles/ai-adoption-checklist-for-it-admin?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/orcado_tsubasa/articles/ai-adoption-checklist-for-it-admin?via=curation</guid>
+      <pubDate>Fri, 04 Dec 2026 18:09:13 +0000</pubDate>
+      <category>DX業務自動化／トークン節約</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; ChatGPTやMicrosoft 365 Copilotなどの主要AIツールにおける情報入力の線引きと学習設定の具体的な条件がわかり、中小企業の情シスが利用規定を策定する場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化・トークン節約 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;ChatGPT や Microsoft 365 Copilot を、すでに一部の社員が使い始めている会社は少なくありません。一方で、「会社の情報を入れてよいか判断できない」ために、全社への展開が止まったままという話をよく聞きます。 この記事では、そうした会社で情報システムの担当者が最初に決めることを 5 つに絞り、決めることと確かめることを具体的に挙げました。根拠には、個人情報保護委員会、総務省と経済産業省、情報処理推進機構（IPA）が公開している資料を使っています。 読み終えると、最初の 1 か月で何を決め、何を確かめればよいかが分かるようにしています。対象は中小企業の情報システムの担...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️📱 【未来感】EdgeブラウザをAIが直接動かす！Copilot Coworkの自動入力が凄すぎた</title>
+      <link>https://zenn.dev/softbank/articles/50f0d9bd3e35c2?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/softbank/articles/50f0d9bd3e35c2?via=curation</guid>
+      <pubDate>Fri, 04 Dec 2026 18:09:13 +0000</pubDate>
+      <category>DX業務自動化／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot CoworkのEdgeブラウザ操作機能を用いた補助金一次審査の自動化手順がわかり、定型業務の効率化に活用できる。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: DX業務自動化・アプリ開発 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;こんにちは、クラウドエンジニアの須藤です。 この記事では、Microsoft 365 Copilot の Copilot Cowork に追加された「Edge ブラウザ操作」の機能について、概要と実際の業務で試してみた結果を紹介していきたいと思います。 以前、催促の業務は Copilot Cowork にやってもらおう という記事で、Copilot Cowork がメールの確認からリマインドメールの送信までを自律的にこなしてくれる様子をご紹介しました。 Copilot Cowork はその後も進化を続け、ついに Microsoft Edge を使った Web サイトの操作 まで AI に...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ 12月15日に停止する開発者環境をマネージド環境に切り替えてみた</title>
+      <link>https://qiita.com/Tatsuroh_Dohi/items/e20c7ca4f501e4417d30?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Tatsuroh_Dohi/items/e20c7ca4f501e4417d30?via=curation</guid>
+      <pubDate>Fri, 04 Dec 2026 18:09:13 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Power Platformの開発者環境をマネージド環境に切り替える手順とライセンスの注意点がわかり、管理者が環境の移行作業を行う場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事は、2026年12月2日にLinkedInで公開した記事の転載です。内容は2026年11月26日時点の情報に基づきます。 Power Platformの開発者環境は、Power Apps Developer Planに登録すると無償で作成されていたため、検証...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️📱 Copilotの「高度なパッケージのアップロード」とは？Microsoft 365管理センターの設定・配布手順</title>
+      <link>https://qiita.com/phamxuanquyen22/items/6a11dd8c2d4936be5976?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/phamxuanquyen22/items/6a11dd8c2d4936be5976?via=curation</guid>
+      <pubDate>Fri, 04 Dec 2026 18:09:13 +0000</pubDate>
+      <category>DX業務自動化／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft 365管理センターでの高度なパッケージアップロードの設定手順と配布方法がわかり、管理者が組織内のCopilotエージェント運用を制御する場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;執筆している2026年12月4日時点の情報です。Microsoft Copilotの管理機能は更新が速いため、最新情報は必ず公開情報（本記事末尾の参考リンク）もあわせてご確認ください。 本稿は公式の公開情報を整理したものです。管理センターの設定変更、ZIPの登録、配布は実...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ 「Copilotを社内で活かしたい」と頼まれたら、最初に3層へ仕分ける ― 使い方・データと権限（Work IQ）・任せる業務のチェックリスト</title>
+      <link>https://qiita.com/TOSHIMITSU_MIYACHI/items/e4e9e1dada2229adbb9d?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/TOSHIMITSU_MIYACHI/items/e4e9e1dada2229adbb9d?via=curation</guid>
+      <pubDate>Fri, 04 Dec 2026 18:09:13 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; M365 Copilotの導入相談を3つの層に仕分ける手順と、情報システム部門への確認事項が分かり、社内展開の初期検討に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;株式会社AI Orchestraのみやっち🧑‍💻です。 「Copilotを社内でもっと活かしたい」「Copilotを教えてほしい」。こう頼まれたとき、そのまま引き受けると話が噛み合わなくなることがあります。同じCopilotという言葉の中に、別々の3つの相談が入っているから...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.04 10:57　新規5件、チェック5件、通過1件、リクエスト3回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-04T1057</link>
