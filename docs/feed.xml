@@ -5,7 +5,31 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 18:09:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 01:57:36 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.05 10:57　新規3件、チェック3件、通過2件、リクエスト3回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-05T1057</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261205T015736Z</guid>
+      <pubDate>Sat, 05 Dec 2026 01:58:36 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：297件&lt;/p&gt;&lt;p&gt;新規件数：3件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ Microsoft 365 Copilot のカスタムエンジンエージェント入門: Teams から自前の AI エージェントを呼ぶ</title>
+      <link>https://zenn.dev/exwzd/articles/20261201-custom-engine-agent?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/exwzd/articles/20261201-custom-engine-agent?via=curation</guid>
+      <pubDate>Sat, 05 Dec 2026 01:57:36 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft 365 CopilotのカスタムエンジンエージェントをTeamsやCopilot Chatから呼び出す手順とコード構成がわかり、社内問い合わせボットを構築する場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;CTO 室の伊賀です。 本記事はエクサウィザーズ Advent Calendar 2026 の 5 日目の記事です。 この記事は生成 AI と一緒に作成しています。調査の整理、サンプルの実装、文章の下書きと推敲に生成 AI を使い、内容は筆者が確認しています。 「このツールを使いたいのですが、どこに申請すればよいですか」という問い合わせは、Microsoft Teams でよく見かけます。 Microsoft 365 Copilot のカスタムエンジンエージェント（custom engine agent）を使うと、こうした問い合わせに答える AI エージェントを自分たちで作り、普段使って...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 Copilot に SKILL.md を配るとき、PowerPoint と Agent Builder では置き方が違う</title>
+      <link>https://qiita.com/chooser/items/7494ebe94a2918148078?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/chooser/items/7494ebe94a2918148078?via=curation</guid>
+      <pubDate>Sat, 05 Dec 2026 01:57:36 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; PowerPointとAgent BuilderにおけるSKILL.mdの配置の違いと検証手順がわかるため、カスタム指示やエージェントの構築・運用時に活用できる。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;上原正吉（EarthLink Network Co., Ltd.）。AI会社・AI社員による業務自動化と、人の逐次介入なしに24時間自動開発を回す仕組みを自社で実践しています。開発ノウハウと具体的な設定方法、運用して分かった改善点を公開しています。 Copilot に ...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.05 03:09　新規18件、チェック18件、通過5件、リクエスト6回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-05T0309</link>

@@ -252,9 +252,9 @@
   },
   {
     "date": "2026-12-05",
-    "input": 18,
-    "accepted": 5,
-    "calls": 6,
+    "input": 3,
+    "accepted": 2,
+    "calls": 3,
     "retries": 0,
     "aborted": false
   }
