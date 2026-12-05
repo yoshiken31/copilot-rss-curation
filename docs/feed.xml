@@ -5,7 +5,23 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 01:57:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:09:22 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.06 03:09　新規6件、チェック6件、通過1件、リクエスト2回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-06T0309</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261205T180922Z</guid>
+      <pubDate>Sat, 05 Dec 2026 18:10:22 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：294件&lt;/p&gt;&lt;p&gt;新規件数：6件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝🪙 Copilot Harness のコンテキストウィンドウ上限値を計測してみた</title>
+      <link>https://qiita.com/katohiro_fi/items/e8766489e022049a53aa?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/katohiro_fi/items/e8766489e022049a53aa?via=curation</guid>
+      <pubDate>Sat, 05 Dec 2026 18:09:22 +0000</pubDate>
+      <category>MDファイル運用／トークン節約</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot Studioエージェントのコンテキストウィンドウ上限値と圧縮挙動の検証結果が分かり、長文の対話設計やモデル選定に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・トークン節約 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;サマリー（忙しい人向け） Microsoft Copilot Harness（Copilot Studio Agent）が、1つのウインドウでどこまで覚えているか、そのコンテキストウィンドウ上限値を計測しました。 モデルはClaude Sonnet 5.5とClaude ...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.05 10:57　新規3件、チェック3件、通過2件、リクエスト3回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-05T1057</link>
