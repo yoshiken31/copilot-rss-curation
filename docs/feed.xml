@@ -5,7 +5,39 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 01:57:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 18:09:30 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.07 03:09　新規13件、チェック13件、通過3件、リクエスト4回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-07T0309</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261206T180930Z</guid>
+      <pubDate>Sun, 06 Dec 2026 18:10:30 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：287件&lt;/p&gt;&lt;p&gt;新規件数：13件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ Copilotに社内資料を入れていい？200人展開前後で変わった3つの答え方</title>
+      <link>https://qiita.com/Sidejob/items/d8a7361247351d72b1a8?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Sidejob/items/d8a7361247351d72b1a8?via=curation</guid>
+      <pubDate>Sun, 06 Dec 2026 18:09:30 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; M365 Copilotの200人規模への展開前後におけるデータセキュリティやアクセス権の判断基準の変化がわかり、社内展開の運用管理の場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事で分かること： M365 Copilotのデータ境界（テナント内に留まる仕組みと、その限界） 展開前と展開後で変わった「入れていい」の判断基準3点 機密ラベル・部外秘資料との組み合わせで実際に出た質問への整理 対象読者：社内にMicrosoft 365 Co...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ Beyont、三菱電機デジタルイノベーションの見積り支援AI構築と内製化を伴走支援 | Dellows ...</title>
+      <link>https://news.dellows.jp/826124?via=curation</link>
+      <guid isPermaLink="true">https://news.dellows.jp/826124?via=curation</guid>
+      <pubDate>Sun, 06 Dec 2026 18:09:30 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; 月約33時間の作業時間削減やキーワード一致率94%といった数値と、見積り支援AIの構築手法がわかり、社内業務の自動化を検討する場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: news.dellows.jp&lt;/p&gt;&lt;p&gt;... Copilot Studio を活用した「見積り業務支援AIエージェント」のMVP構築 ... Copilot Studio の講座や短い間隔での定例技術相談、回答精度を確認する評価 ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ Copilot in Excelの@clean-dataが修正する4種類のデータズレ</title>
+      <link>https://qiita.com/Sidejob/items/d157b1f1aca9f333ac05?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Sidejob/items/d157b1f1aca9f333ac05?via=curation</guid>
+      <pubDate>Sun, 06 Dec 2026 18:09:30 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot in Excelの@clean-dataによる4種類のデータズレ修正手順と実務での注意点がわかり、月次集計前のデータ整備に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事で分かること： @clean-dataが検出・修正できる4種類のデータズレの内容と動作の範囲 適用時の操作手順と、適用前に準備しておくこと 修正できないケースと「残る手作業」の判断基準 Excelで集計を担当している人なら、集計前の手直しに使う時間をいちどは...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.06 10:57　新規5件、チェック5件、通過0件、リクエスト1回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-06T1057</link>
