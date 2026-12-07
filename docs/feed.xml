@@ -5,7 +5,39 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 01:57:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:09:43 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.08 03:09　新規11件、チェック11件、通過3件、リクエスト4回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-08T0309</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261207T180943Z</guid>
+      <pubDate>Mon, 07 Dec 2026 18:10:43 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：289件&lt;/p&gt;&lt;p&gt;新規件数：11件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝⚙️ 【SharePoint】新規機能3つを試してみた</title>
+      <link>https://qiita.com/HikaPico/items/696d3bf875296372fa27?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/HikaPico/items/696d3bf875296372fa27?via=curation</guid>
+      <pubDate>Mon, 07 Dec 2026 18:09:43 +0000</pubDate>
+      <category>MDファイル運用／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; SharePointの「サイトのスキル」機能を使ったCopilotの作成手順と設定方法が分かり、社内の情報共有やFAQ対応を効率化したい場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;SharePointサイトの設定画面に先週から「（新規）」と表示されている機能があることをご存じでしょうか？ 今回は、以下の3つの機能を実際に確認してみました！ サイトのスキル：Copilotを使って、サイト内で利用できるスキルを作成 サイトのブランド化：サイトの配...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ Exchange Onlineの予定表は単なるスケジューラではない？ Microsoft Copilot Chatで業務支援を検証してみた</title>
+      <link>https://qiita.com/AkiraTokida/items/7147332ba1a97b151541?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/AkiraTokida/items/7147332ba1a97b151541?via=curation</guid>
+      <pubDate>Mon, 07 Dec 2026 18:09:43 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft 365 Copilotを活用し、予定表・メール・Teamsを横断した業務負荷分析やタスク抽出の検証結果がわかるため、組織の業務効率化を進める場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;本記事は筆者個人による検証の結果をまとめたものであり、所属組織の公式見解ではありません。 また、本記事に登場する人物・会社名・案件（顧客「某A社」、Microsoft 365更改プロジェクトなど）はすべて検証用に作成した架空のものであり、実在の人物・団体・案件とは一切関...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ 「何から作れば？」「出力が微妙…」業務AIづくりでつまずく2つの壁と越え方</title>
+      <link>https://zenn.dev/upgradetech/articles/b673814138afb0?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/upgradetech/articles/b673814138afb0?via=curation</guid>
+      <pubDate>Mon, 07 Dec 2026 18:09:43 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot Studioやエージェントビルダーを活用した業務AIの作成・修正手順がわかり、チャットボット構築や業務改善に取り組む際に参考になります。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;「AIで業務をラクにしたいけれど、何から作ればいいか分からない」 「作ってはみたものの、出力が微妙でそのままでは使えない」 業務向けのAIを自分で作る人を支援していると、この2つの声をよく聞きます。 業務にAIを取り入れようとするとき、つまずく場所は大きく2つあります。 最初の一歩（作る）：AIで何ができて、ツールをどう組み立てればいいのか分からず、最初の1つが作れない そのあと（直す）：作ってはみたものの期待通りの出力にならず、どう直せば実務で使えるレベルになるのか分からない この記事では、2つの壁をそれぞれどう越えるかを、実際に動かした画面とともに紹介します。 結論を先に書くと、作る...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.07 10:57　新規6件、チェック6件、通過0件、リクエスト1回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-07T1057</link>
