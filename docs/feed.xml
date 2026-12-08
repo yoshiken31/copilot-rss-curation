@@ -5,7 +5,31 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:57:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:09:18 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.09 03:09　新規14件、チェック12件、通過2件、リクエスト4回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-09T0309</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261208T180918Z</guid>
+      <pubDate>Tue, 08 Dec 2026 18:10:18 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：286件&lt;/p&gt;&lt;p&gt;新規件数：14件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 最近私が知ったMicrosoft Copilotで認知負荷を減らす方法を君たちはまだ知らない</title>
+      <link>https://qiita.com/yuyanz/items/c6b957ed738457b2057e?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/yuyanz/items/c6b957ed738457b2057e?via=curation</guid>
+      <pubDate>Tue, 08 Dec 2026 18:09:18 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; 文章の添削時に差分をHTML表示させるプロンプト設計手法がわかり、ドキュメントのレビューや校正作業で活用できます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに 長いチャット、読みづらいですよね。 そんなとき、どうしていますか？ 先日、Microsoft Copilotに回答をHTMLにしてもらって、見やすくする方法を紹介しました。 Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることに...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ アダプティブ カード デザイナーの使い方：その11 パーツの紹介（Accordion）</title>
+      <link>https://blog.jbs.co.jp/entry/2026/12/08/101235?via=curation</link>
+      <guid isPermaLink="true">https://blog.jbs.co.jp/entry/2026/12/08/101235?via=curation</guid>
+      <pubDate>Tue, 08 Dec 2026 18:09:18 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; アダプティブ カードのAccordionパーツの設定手順と各パラメータの挙動がわかり、Power Automateなどでチャットカードを設計する場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: blog.jbs.co.jp&lt;/p&gt;&lt;p&gt;アダプティブ カード デザイナーの使い方を解説するシリーズ第11弾。コンテンツの折りたたみが可能な「Accordion」パーツの基本操作や設定項目を画像付きで詳しくご紹介します。&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.08 10:57　新規4件、チェック4件、通過0件、リクエスト2回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-08T1057</link>
