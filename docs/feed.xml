@@ -5,7 +5,47 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 01:57:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:09:39 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.10 03:09　新規12件、チェック12件、通過4件、リクエスト5回（再試行1回）</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-10T0309</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261209T180939Z</guid>
+      <pubDate>Wed, 09 Dec 2026 18:10:39 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：1回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：288件&lt;/p&gt;&lt;p&gt;新規件数：12件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ CopilotのOffice横断編集、社内展開担当者が確認する3点</title>
+      <link>https://qiita.com/Sidejob/items/4fe748a7078dca316565?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Sidejob/items/4fe748a7078dca316565?via=curation</guid>
+      <pubDate>Wed, 09 Dec 2026 18:09:39 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft 365 CopilotのOffice横断編集機能の導入時に確認すべきライセンス・セキュリティ・ロールアウトの3点と問い合わせ対応の手順がわかり、社内展開の管理に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;「Copilotで複数のファイルをまたいで編集できるようになった、と聞いたのですが、私の画面では出ていません」という問い合わせが社内から来たのは先週のことだった。200人に展開してから、こういう「知っているのに使えない」問い合わせが一番多い。今回は、Copilot for ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️📝 「前提をそろえる」から始めるCopilotのチーム活用</title>
+      <link>https://qiita.com/y4nag1d/items/7f60504a9c0752402f13?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/y4nag1d/items/7f60504a9c0752402f13?via=curation</guid>
+      <pubDate>Wed, 09 Dec 2026 18:09:39 +0000</pubDate>
+      <category>DX業務自動化／MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; SharePoint Listsを活用してチームの共通前提（ゴールド層）を整理し、Copilotの参照精度を高める手法がわかる。チームでM365 Copilotを活用してプロジェクトの方向性を揃える場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化・MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;Copilotをチームで使うなら、AIが参照する仕事の前提も、チームでそろえておきたい。 プロジェクトの目的、対象範囲、優先順位、決定事項。 各メンバーが資料を作ったり、次のアクションを考えたりするときに、こうした前提が共通していれば、成果物の方向性も合わせやすくなります...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝⚙️ CopilotでPowerShellを書き、疎通確認の自動化をする</title>
+      <link>https://qiita.com/ambientmikan/items/604b2622cd27cdc0a934?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/ambientmikan/items/604b2622cd27cdc0a934?via=curation</guid>
+      <pubDate>Wed, 09 Dec 2026 18:09:39 +0000</pubDate>
+      <category>MDファイル運用／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilotを活用してPowerShellの自動化スクリプトを作成する具体的なプロンプトとコード例が示されており、業務の効率化手順としてそのまま利用できる。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;こんにちは。株式会社スリーシェイクでSREエンジニアをしています。 普段はk8sやパブリッククラウドを扱う案件に参画していますが、以前は事業会社で情シス・社内SEをしており、現職も始めはコーポレートエンジニアとして入社しました。 社内システムの業務改善を技術支援することには...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️📱 週報のために集めた記録が、案件の判断材料になる。Copilot Cowork × AI 分析で作る案件管理のデータ基盤</title>
+      <link>https://qiita.com/EijiUkeguchi/items/90039caaa8e334d5aefd?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/EijiUkeguchi/items/90039caaa8e334d5aefd?via=curation</guid>
+      <pubDate>Wed, 09 Dec 2026 18:09:39 +0000</pubDate>
+      <category>DX業務自動化／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot CoworkとDataverseを連携し、週報と案件管理データを自動生成する手順と失敗事例がわかる。業務アプリの入力を効率化し、データ基盤として活用したい場面で使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: DX業務自動化・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに 金曜の夕方、週報の欄を前に「今週なにやったっけ」と、メールとTeamsをさかのぼっていませんか。 私のチームでは、GASSAI（BIPROGYグループのマネージドサービスの統合ブランド）をはじめとする案件の進み具合を、社内の案件管理アプリで管理しています。Pow...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.09 10:57　新規4件、チェック4件、通過0件、リクエスト1回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-09T1057</link>
