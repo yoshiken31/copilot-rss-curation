@@ -292,10 +292,10 @@
   },
   {
     "date": "2026-12-10",
-    "input": 12,
-    "accepted": 4,
-    "calls": 5,
-    "retries": 1,
+    "input": 10,
+    "accepted": 1,
+    "calls": 2,
+    "retries": 0,
     "aborted": false
   }
 ]

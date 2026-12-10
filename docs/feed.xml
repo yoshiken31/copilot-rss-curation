@@ -5,7 +5,23 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 18:09:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:57:54 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.10 10:57　新規10件、チェック10件、通過1件、リクエスト2回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-10T1057</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261210T015754Z</guid>
+      <pubDate>Thu, 10 Dec 2026 01:58:54 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：290件&lt;/p&gt;&lt;p&gt;新規件数：10件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ Power Automate × Excelの転記フローが止まる、点検する3か所の手順</title>
+      <link>https://qiita.com/Sidejob/items/3398f0ddf036a609db46?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Sidejob/items/3398f0ddf036a609db46?via=curation</guid>
+      <pubDate>Thu, 10 Dec 2026 01:57:54 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Power AutomateとExcelの連携フローが止まる原因と点検・修正手順が分かり、RPAの保守や業務自動化のトラブルシューティングに使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;月次レポートの転記フローが朝起きたら止まっていた。エラーメッセージは「アイテムが見つかりません」。Excelのテーブル名を変えた覚えはないのに、なぜこうなるのか。Power Automate と Excel のフローが止まるときの原因は大体3か所に集中している。現場で繰り返...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.10 03:09　新規12件、チェック12件、通過4件、リクエスト5回（再試行1回）</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-10T0309</link>
