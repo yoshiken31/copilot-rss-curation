@@ -5,7 +5,39 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:56:51 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:09:45 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.12 03:09　新規12件、チェック12件、通過3件、リクエスト5回（再試行1回）</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-12T0309</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261211T180945Z</guid>
+      <pubDate>Fri, 11 Dec 2026 18:10:45 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：1回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：288件&lt;/p&gt;&lt;p&gt;新規件数：12件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ Copilot Studioのエージェントフローとは？開発・テスト・評価・デプロイを解説</title>
+      <link>https://qiita.com/chihineko/items/013242773080c5189287?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/chihineko/items/013242773080c5189287?via=curation</guid>
+      <pubDate>Fri, 11 Dec 2026 18:09:45 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot Studioのエージェントフローの仕組みと評価・デプロイ手順が分かり、チャットボットの品質検証や業務自動化設計を行う場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;1. はじめに Copilot Studioでは、AIエージェントがユーザーの質問に回答するだけでなく、業務処理を実行することもできます。 そのために利用される機能の1つが「エージェントフロー」です。 今回は、エージェントフローの仕組みと、エージェントを開発して公開するま...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ Copilot Workspace で「もうひとりの私」をつくる！イベント企画と業務改善での活用事例</title>
+      <link>https://qiita.com/YurimyMiyu/items/003f5ccf1d217ec3d62f?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/YurimyMiyu/items/003f5ccf1d217ec3d62f?via=curation</guid>
+      <pubDate>Fri, 11 Dec 2026 18:09:45 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot Workspaceを用いたイベント企画の資料整理や業務改善レポート作成の効率化手法がわかり、情報整理や発表資料作成の場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに ごきげんよう、百合宮桜（Miyu）です(*'▽') 今回は CwBJ 企画なので Copilot Workspace の活用方法を書いてみようと思います。 この記事は 🎄 CWBJ Advent Calendar 2026 🎄の12月11日分です🎂 C...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 AIチャットをWebアプリに拡張する ── Copilot Studio × MCP Appsによるコンテキスト連携</title>
+      <link>https://zenn.dev/upgradetech/articles/b23b2c66e07a44?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/upgradetech/articles/b23b2c66e07a44?via=curation</guid>
+      <pubDate>Fri, 11 Dec 2026 18:09:45 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot StudioとMCP Appsを連携しチャット内にReact製Web UIを表示・操作する手順がわかるため、高度なエージェント開発場面で活用できる。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;2026年11月に更新されたMicrosoft Learnでは、Copilot StudioのMCP Apps対応が案内されています。 MCP Appsを利用すると、エージェントとの会話に操作可能なWeb UIを組み込めます。表やフォームを会話内に表示し、そのまま画面上で操作できます。 例えば、社内ヘルプデスクの担当者が「Power Appsの共有エラー」について、過去の問い合わせを調べる場面を考えます。チャットだけの場合、似た問い合わせを見つけるたびに受付番号を控え、「No.1042とNo.1077とNo.1101に共通する原因を教えて」のように文章で指定する必要があります。 MCP ...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.11 10:56　新規16件、チェック16件、通過3件、リクエスト5回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-11T1056</link>
