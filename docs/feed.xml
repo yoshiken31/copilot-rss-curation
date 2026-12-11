@@ -5,7 +5,39 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 18:08:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:56:51 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.11 10:56　新規16件、チェック16件、通過3件、リクエスト5回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-11T1056</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261211T015651Z</guid>
+      <pubDate>Fri, 11 Dec 2026 01:57:51 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：284件&lt;/p&gt;&lt;p&gt;新規件数：16件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ Microsoft 365 Copilotを社内に展開するとき最初の1週間に確認する5か所（2026年）</title>
+      <link>https://qiita.com/Sidejob/items/ae2adbff13593c6f2a1d?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Sidejob/items/ae2adbff13593c6f2a1d?via=curation</guid>
+      <pubDate>Fri, 11 Dec 2026 01:56:51 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft 365 Copilot展開時の確認すべき5か所と対応手順がわかり、社内導入時のトラブルを防ぐ場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事で分かること： Microsoft 365 Copilotを社内に初めて展開するときに確認すべき5か所 各ポイントで実際に起きやすい問題と確認手順 200人規模の企業展開で経験した実務上の注意点 対象読者 社内にMicrosoft 365 Copilotを...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 Copilot Studioの仕組みを解説！RAG・セキュリティ・公開チャネル・利用状況の監視</title>
+      <link>https://qiita.com/chihineko/items/3ff82fcafe5ad0e7bbe9?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/chihineko/items/3ff82fcafe5ad0e7bbe9?via=curation</guid>
+      <pubDate>Fri, 11 Dec 2026 01:56:51 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot StudioのRAGの仕組みやセキュリティ、公開チャネル、監視指標がわかるため、エージェントの設計や運用管理を検討する場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;1. はじめに Copilot Studioでは、エージェントを作成するだけでなく、データの取得方法やセキュリティ、公開先、利用状況なども管理できます。 今回は、Copilot Studioがデータをどのように処理するのか、またエージェントを安全に運用するための仕組みにつ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ Copilot StudioとPower Automateをつなぐと止まる3か所、企業担当者の確認メモ（2026年）</title>
+      <link>https://qiita.com/Sidejob/items/9da6f19961e77a4d8f0c?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Sidejob/items/9da6f19961e77a4d8f0c?via=curation</guid>
+      <pubDate>Fri, 11 Dec 2026 01:56:51 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot StudioからPower Automateを呼び出す際の認証エラー、120秒のタイムアウト、環境の不一致を防ぐ具体的な確認手順と対処法がわかり、エージェントの実装・運用時に活用できます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事で分かること： Copilot StudioからPower Automateフローを呼び出すときに詰まりやすい3か所 各ポイントの確認手順と対処の方向性 2026年の企業環境における実務上の注意点 対象読者 大企業でCopilot StudioとPower...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.11 03:08　新規7件、チェック7件、通過0件、リクエスト1回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-11T0308</link>
