@@ -5,7 +5,23 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 01:57:14 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 18:09:47 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.14 03:09　新規8件、チェック8件、通過1件、リクエスト2回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-14T0309</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261213T180947Z</guid>
+      <pubDate>Sun, 13 Dec 2026 18:10:47 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：292件&lt;/p&gt;&lt;p&gt;新規件数：8件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ Power Apps × SharePoint × Teamsで作るシンプルな問い合わせ対応記録アプリの仕組み</title>
+      <link>https://zenn.dev/n_dev/articles/b3295fbb6aa8ed?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/n_dev/articles/b3295fbb6aa8ed?via=curation</guid>
+      <pubDate>Sun, 13 Dec 2026 18:09:47 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Power AppsとPower Automate、SharePoint、Teamsを連携した問い合わせ管理アプリの設計手法と具体的な数式がわかり、社内の業務効率化に活用できる。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;日々の作業依頼や問い合わせ対応において、「誰がいつ対応を始めたか」「今どの状態にあるか」をリアルタイムに追えるようにするため、Microsoft 365 の標準ツールを組み合わせた対応管理アプリを構築した。 本記事では、現場で形骸化しないよう入力項目を最小限に絞りつつ、Power Automate をハブにしてデータ登録と Teams 通知をワンセットで実行する設計・実装構成を解説する。 構成要素は Microsoft 365 の標準ツール 4 つである。Power Apps は入力 UI に専念し、データの保存と通知はすべて Power Automate が担う。 Power Apps...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.13 10:57　新規3件、チェック3件、通過0件、リクエスト1回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-13T1057</link>
