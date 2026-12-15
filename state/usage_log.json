@@ -332,10 +332,10 @@
   },
   {
     "date": "2026-12-15",
-    "input": 11,
-    "accepted": 1,
-    "calls": 2,
-    "retries": 0,
+    "input": 4,
+    "accepted": 0,
+    "calls": 1,
+    "retries": 1,
     "aborted": false
   }
 ]
