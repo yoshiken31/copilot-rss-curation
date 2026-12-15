@@ -5,7 +5,31 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 01:57:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:09:19 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.16 03:09　新規18件、チェック17件、通過2件、リクエスト4回（再試行1回）</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-16T0309</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261215T180919Z</guid>
+      <pubDate>Tue, 15 Dec 2026 18:10:19 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：1回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：282件&lt;/p&gt;&lt;p&gt;新規件数：18件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱📝 【Copilot入門】社内FAQはAIにどこまで任せる？ Copilot Studioで考える「答える・聞き返す・人につなぐ」設計</title>
+      <link>https://qiita.com/R-Kasajima_KC/items/70cf70c29270f55c0765?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/R-Kasajima_KC/items/70cf70c29270f55c0765?via=curation</guid>
+      <pubDate>Tue, 15 Dec 2026 18:09:19 +0000</pubDate>
+      <category>アプリ開発／MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot Studioで社内FAQボットを設計する際の「答える・聞き返す・人につなぐ」の切り分け手法がわかり、社内問い合わせ対応の自動化を検討する場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;目次 はじめに 最初に決めるのは「何をもって案内完了とするか」 3つの会話例で、Copilot Studioの設計に落とし込む 作る前に、想定する質問と「期待する対応」を書いておく まとめ 参考文献 1. はじめに この記事は、株式会社ナレッジコミュニケーションの ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ 【Teams】画面共有中の通知、大丈夫？ 情報漏洩を防ぐ3つの対策</title>
+      <link>https://qiita.com/marikoaka/items/9702b05dba6cfb14d374?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/marikoaka/items/9702b05dba6cfb14d374?via=curation</guid>
+      <pubDate>Tue, 15 Dec 2026 18:09:19 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Windowsの「応答不可」やTeamsのウィンドウ共有を活用した情報漏洩を防ぐ設定手順がわかり、顧客とのオンライン会議で利用できる。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに Teamsで画面共有中に、突然OutlookのメールやTeamsのチャット通知が表示されたことはありませんか？ 普段は便利な通知機能ですが、画面共有中は、意図せずメッセージの内容が参加者に見えてしまう可能性があります。 特にお客様との会議では、他のお客様の情報や...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.15 10:57　新規4件、チェック4件、通過0件、リクエスト1回（再試行1回）</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-15T1057</link>
