@@ -5,7 +5,31 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 18:09:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:57:41 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.16 10:57　新規10件、チェック10件、通過2件、リクエスト3回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-16T1057</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261216T015741Z</guid>
+      <pubDate>Wed, 16 Dec 2026 01:58:41 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：290件&lt;/p&gt;&lt;p&gt;新規件数：10件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ Microsoft 365 Copilot の Excel エージェントでデータ分析ブックを作らせる</title>
+      <link>https://zenn.dev/tetsu_beer/articles/20260629-m365-copilot-excel-agent?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/tetsu_beer/articles/20260629-m365-copilot-excel-agent?via=curation</guid>
+      <pubDate>Wed, 16 Dec 2026 01:57:41 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Excelエージェントを使ったデータ分析ブックの作成手順と具体的なプロンプト例がわかり、Excelでの資料作成を効率化したい場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot に Word / Excel / PowerPoint エージェントが追加され、2026年4月に一般提供（GA）になりました。チャットで指示するだけで Office ファイルそのものを作ってくれる機能です。 この記事では Excel エージェントを取り上げます。表の作成・集計・グラフ・要約まで、ブックを丸ごと組み立ててくれます。PowerPoint・Word は別記事で紹介しています。 有償の Copilot ライセンスがなくても利用可（無償の Copilot Chat ユーザーでもOK） Microsoft 365 Personal / Fa...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ Copilot Managed Runtime（CMR）とは？ できることとできないこと、ライセンスと費用、競合との違いを解説</title>
+      <link>https://zenn.dev/upgradetech/articles/a3b1ec28ef92e5?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/upgradetech/articles/a3b1ec28ef92e5?via=curation</guid>
+      <pubDate>Wed, 16 Dec 2026 01:57:41 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot Managed Runtimeの機能、ライセンス、制限事項が網羅されており、Microsoft 365環境でのアプリ実行基盤の導入検討時に役立つ。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;本記事の前提（2026年12月14日時点） Copilot Managed Runtime：2026年9月にパブリックプレビュー開始。2026年11月中旬から一般提供を順次展開中で、12月中旬に完了予定（MC1558033） 作成ツールの提供状況は個別に異なります。Copilot Studioでのアプリ作成はプレビュー、Copilot Codeは本記事の執筆時点で、新機能の先行提供プログラム「Frontier」での提供です 検証に使ったツール：Claude Code＋公式プラグイン copilot-managed-runtime 2.1.18、CMR CLI（ms）1.1.0 「筆者の検...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.16 03:09　新規18件、チェック17件、通過2件、リクエスト4回（再試行1回）</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-16T0309</link>

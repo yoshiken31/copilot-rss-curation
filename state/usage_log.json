@@ -340,10 +340,10 @@
   },
   {
     "date": "2026-12-16",
-    "input": 17,
+    "input": 10,
     "accepted": 2,
-    "calls": 4,
-    "retries": 1,
+    "calls": 3,
+    "retries": 0,
     "aborted": false
   }
 ]
