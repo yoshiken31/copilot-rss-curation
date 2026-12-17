@@ -348,10 +348,10 @@
   },
   {
     "date": "2026-12-17",
-    "input": 22,
-    "accepted": 4,
-    "calls": 6,
-    "retries": 3,
+    "input": 3,
+    "accepted": 0,
+    "calls": 1,
+    "retries": 0,
     "aborted": false
   }
 ]
