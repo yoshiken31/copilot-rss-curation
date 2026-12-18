@@ -5,7 +5,47 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:09:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:57:48 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.18 10:57　新規10件、チェック10件、通過4件、リクエスト6回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-18T1057</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261218T015748Z</guid>
+      <pubDate>Fri, 18 Dec 2026 01:58:48 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：290件&lt;/p&gt;&lt;p&gt;新規件数：10件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ Power Automateにおけるデータ型とApply to each</title>
+      <link>https://blog.jbs.co.jp/entry/2026/12/18/095034?via=curation</link>
+      <guid isPermaLink="true">https://blog.jbs.co.jp/entry/2026/12/18/095034?via=curation</guid>
+      <pubDate>Fri, 18 Dec 2026 01:57:48 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Power AutomateでのApply to eachとデータ型の関係、条件分岐を活用したメール送信の具体的手順がわかり、Excel連携の業務自動化に活用できる。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: blog.jbs.co.jp&lt;/p&gt;&lt;p&gt;Power Automateでフローを作成する際、繰り返し処理を行うためによく使われる「Apply to each」ですが、フローを作成していると意図せず自動で設定されたことはありませんか？ 本記事では「Apply to each」とデータ型の関係や自動で設定される条件と、その使い方についてご紹介します。 Apply to eachとは データ型について データ件数とApply to each Apply to eachの使い方 事前準備 フローの作成「トリガー」～「データの取得」 フローの作成「Apply to each」 フローの作成「メール送信」 テスト おわりに Apply to ea&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 Copilotとエージェントを社内展開する前に情シスが決める4つのこと（データ・作成者・接続先・運用）</title>
+      <link>https://zenn.dev/kazoozoo/articles/copilot-rollout-four-decisions?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/kazoozoo/articles/copilot-rollout-four-decisions?via=curation</guid>
+      <pubDate>Fri, 18 Dec 2026 01:57:48 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; SharePointの検索除外やPower Platformのデータポリシーによるコネクタ制御など、Copilot Studio展開時の具体的なガバナンス設定手法がわかるため、情シス担当者が社内展開ルールを策定する場面で活用できます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot とエージェントを広げる前に決める4つの論点 「個人で試す → 部門で使う → 全社展開」の3段階ルール データポリシー（DLP）で Copilot Studio の何を止められるか そのまま使えるチェックリスト24項目 社内展開でつまずく原因は、AI の性能よりもデータの置き場所と権限です。エージェントや自動化フローを誰でも作れるようになると、その影響はさらに広がります。 全社員に共有されているサイト・フォルダーを、誰がいつまでに洗い出すか 人事・給与・M&amp;amp;A・顧客の個人情報など、高リスク情報の置き場所 権限の見直しが終わるまで、高リスクサイト...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ Copilot・Agent Builder・Copilot Studio・Power Automateの使い分けとライセンス整理</title>
+      <link>https://zenn.dev/kazoozoo/articles/copilot-agentbuilder-studio-automate?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/kazoozoo/articles/copilot-agentbuilder-studio-automate?via=curation</guid>
+      <pubDate>Fri, 18 Dec 2026 01:57:48 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot関連ツールの使い分け基準とライセンス体系が分かり、社内展開の検討時に役立ちます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;「何をしたいか」で選びます。 機能の一覧で比べると違いが分からなくなるので、まずは次の4つに分けて考えます。 始めるときの順番の目安です。 まず Copilot で試す（1日程度）：プロンプトだけで解決するか確かめます。1回きりの作業はここで終わることが多いです。 同じプロンプトを繰り返し書くようになったら（1週間程度）：同じ資料から答えるなら Agent Builder、決まった手順なら Power Automate です。 それでも足りなければ（1か月以上）：Copilot Studio を情シスと一緒に検討します。 大きな開発から始めないことで、費用と管理の手間を抑えられます。 M...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ Git を知らない私が、Copilot と SharePoint だけで拡張機能の履歴を管理してみた ―― できたこと・できなかったこと・つまずいたこと</title>
+      <link>https://qiita.com/NTK365Notes/items/4783efd35aeb4f7561bd?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/NTK365Notes/items/4783efd35aeb4f7561bd?via=curation</guid>
+      <pubDate>Fri, 18 Dec 2026 01:57:48 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; SharePointとCopilot Chatを活用したバージョン管理の手法と、具体的な運用上の課題がわかる。社内環境でGitを使えない場面での業務改善に役立つ。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事は、なんでもCopilot Part.1 アドベントカレンダーの記事です。 この記事の元ネタは、yuyanz さんの次の記事です。Microsoft 365 Copilot が OneDrive のファイルを直接編集でき、.git の作成と Git コミットまで...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.18 03:09　新規17件、チェック13件、通過0件、リクエスト1回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-18T0309</link>
