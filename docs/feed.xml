@@ -5,7 +5,23 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:57:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:09:29 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.19 03:09　新規14件、チェック14件、通過1件、リクエスト2回（再試行3回）</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-19T0309</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261218T180929Z</guid>
+      <pubDate>Fri, 18 Dec 2026 18:10:29 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：3回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：286件&lt;/p&gt;&lt;p&gt;新規件数：14件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ 管理者主導の Copilot オンボーディング（Learning Agent）を試してみた</title>
+      <link>https://qiita.com/katohiro_fi/items/b879e8d034bb315b84d1?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/katohiro_fi/items/b879e8d034bb315b84d1?via=curation</guid>
+      <pubDate>Fri, 18 Dec 2026 18:09:29 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft 365 Copilotの管理者主導オンボーディング機能の設定手順と利用の流れがわかり、社内展開時における導入プロセスや注意点の検討に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;1. はじめに 社内で Copilot の利活用を進める立場にいるので、Frontier で使えるようになった「管理者主導の Copilot オンボーディング」がどんなものなのか気になったので検証してみました。 MS Learn の Practice Assessment...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.18 10:57　新規10件、チェック10件、通過4件、リクエスト6回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-18T1057</link>
