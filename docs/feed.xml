@@ -5,7 +5,39 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 01:57:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 18:09:35 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.20 03:09　新規7件、チェック7件、通過3件、リクエスト4回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-20T0309</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261219T180935Z</guid>
+      <pubDate>Sat, 19 Dec 2026 18:10:35 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：293件&lt;/p&gt;&lt;p&gt;新規件数：7件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ 任意の受信済みメールを Power Automate でトリガーさせたい</title>
+      <link>https://qiita.com/yamad365/items/979111ddd0925ecb8c9b?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/yamad365/items/979111ddd0925ecb8c9b?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 18:09:35 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Outlookの受信済みメールにフラグをつけてPower Automateを起動する手順と注意点がわかり、個別のメールを手動で処理する業務自動化に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;既に Outlook で受信済みのメールから、任意の「このメール！君に決めたッ！」と選択して Power Automate クラウドフローへ連携させてトリガーしたい場合のアイディアです。 この記事は、Microsoft Power Automate Advent Calen...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 M365 Copilotでクラウドフロー開発支援エージェントを作ってみる</title>
+      <link>https://qiita.com/aachan5550/items/d458de5719bfb4caa649?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/aachan5550/items/d458de5719bfb4caa649?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 18:09:35 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; M365 Copilotのエージェントビルダーを使ったクラウドフロー開発支援エージェントの作成手順がわかる。カスタムエージェントの構築や指示書設計を行う場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに こんにちは、あーちゃんです。 普段は事務職として働きながら、社内で Copilot や Power Platform の活用推進をしています。 この記事は、勉強会「業務×Copilot活用入門 #3 エージェントビルダー」でお話しした内容を、Copilot を使...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 Microsoft Copilot ハーネスのエージェントづくりを「ハーネス エンジニアリング」で捉え直す ― Copilot Studio のスキル差し替え検証から</title>
+      <link>https://qiita.com/tadanok/items/31cb562d3ac3a82cc621?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/tadanok/items/31cb562d3ac3a82cc621?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 18:09:35 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot Studioの複数エージェント構成で発生する設定反映の落とし穴やデバッグ手法がわかり、マルチエージェントを構築する場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事の対象は、Copilot Studio の Microsoft Copilot ハーネスで作るエージェントです。標準ハーネスのエージェントは対象外です。 2026 年 12 月時点の情報です。 以前の連載で「GitHub Copilot ハーネス」と呼んでいた実...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.19 10:57　新規6件、チェック6件、通過0件、リクエスト1回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-19T1057</link>
