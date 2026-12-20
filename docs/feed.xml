@@ -5,7 +5,47 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 01:57:29 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 18:09:32 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.21 03:09　新規12件、チェック12件、通過4件、リクエスト5回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-21T0309</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261220T180932Z</guid>
+      <pubDate>Sun, 20 Dec 2026 18:10:32 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：288件&lt;/p&gt;&lt;p&gt;新規件数：12件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝⚙️ GitHubの Pull Requestによる、技術記事レビューフローをつくる</title>
+      <link>https://zenn.dev/bitkey_dev/articles/50cb931aa65822?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/bitkey_dev/articles/50cb931aa65822?via=curation</guid>
+      <pubDate>Sun, 20 Dec 2026 18:09:32 +0000</pubDate>
+      <category>MDファイル運用／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; GitHubのPull Requestを活用した技術記事レビューフローや、Copilot Code Reviewのプロンプト設定例がわかる。技術広報のレビュー効率化やAI表現の排除に取り組む場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;株式会社ビットキー 技術広報チームのひらったーです！ 技術記事を公開するまでのレビューを、GitHubの Pull Request（以下 PR）の上に一本化する仕組みを作りました。 記事を PRとして出すと、必要なレビュアーに通知が飛び、表記は textlintが、技術広報の観点は GitHub Copilot Code Reviewがチェックします。 まだ作ったばかりですが運用していて、執筆時点でレビューが 20本ほど通りました。 この記事では、どんな理由でどんなフローにしたか…といったことを、あくまで私たちの一例として紹介します！ なぜ PRに一本化しようと考えたのか どんな体験を目...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️📱 Fabric の新しい Copilot（プレビュー）と Project Osmos を試験用ワークスペースで動かして CU を測ってみた</title>
+      <link>https://qiita.com/daizou703/items/4a3e68b536db3f363bf7?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/daizou703/items/4a3e68b536db3f363bf7?via=curation</guid>
+      <pubDate>Sun, 20 Dec 2026 18:09:32 +0000</pubDate>
+      <category>DX業務自動化／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft FabricのCopilotおよびProject Osmosにおける容量（CU）の消費量を検証した事例で、データ基盤の運用管理に役立つ。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事の想定読者 Microsoft Fabric の管理者で、Copilot などの AI の機能をメンバーに開放するか迷っている方 Fabric の容量（CU）の使い方を管理している方 Project Osmos（Fabric データ エンジニアリング エージェン...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️🪙 CopilotライセンスなしでWork IQ APIをPowerShellから叩いてみた</title>
+      <link>https://qiita.com/DaddyDaddy/items/eb3987107d64c0833749?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/DaddyDaddy/items/eb3987107d64c0833749?via=curation</guid>
+      <pubDate>Sun, 20 Dec 2026 18:09:32 +0000</pubDate>
+      <category>DX業務自動化／トークン節約</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; PowerShellでWork IQ APIを呼び出し、CopilotライセンスなしでM365データに自然言語で問い合わせる手順がわかるため、コスト削減やAPI活用の検証場面で使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: DX業務自動化・トークン節約 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに Microsoft 365 Copilotの従量課金（Copilot Credits）の仕組みを調べているうちに、Work IQ API というものを見つけました。 Work IQ APIは、メール・予定・ファイル・Teamsメッセージなど、Microsoft ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ Microsoft 365 Copilot導入前の過剰共有チェック20項目と、PowerShellでの洗い出し手順</title>
+      <link>https://zenn.dev/kazoozoo/articles/m365-copilot-oversharing-checklist?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/kazoozoo/articles/m365-copilot-oversharing-checklist?via=curation</guid>
+      <pubDate>Sun, 20 Dec 2026 18:09:32 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft 365 Copilot導入前の過剰共有チェックリスト20項目とPowerShellによる洗い出し手順がわかり、導入時のセキュリティ対策に使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot が「どこまでの社内情報を回答に使うか」の仕組み 導入前に潰しておきたい過剰共有のパターン4つ そのまま使えるチェックリスト20項目（タスクリスト形式） SharePoint Online Management Shell で過剰共有を洗い出すコマンド 一般社員アカウントで行う「出てこないこと」テストの記録表 結論から言うと、Copilot は新しい権限を作りません。問題になるのは、本来見せるべきでない人に、すでに閲覧権限が付いている状態です。Copilot はそれを検索しやすくするだけなので、導入前に共有範囲を整えることが一番効きます。 Mic...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.20 10:57　新規3件、チェック3件、通過0件、リクエスト1回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-20T1057</link>
