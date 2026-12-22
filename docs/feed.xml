@@ -5,7 +5,63 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 01:57:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:09:52 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.23 03:09　新規15件、チェック15件、通過6件、リクエスト8回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-23T0309</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261222T180952Z</guid>
+      <pubDate>Tue, 22 Dec 2026 18:10:52 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：285件&lt;/p&gt;&lt;p&gt;新規件数：15件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ AI とともに、働き方を変える。月間利用率 100 ％を実現したソニーマーケティングの Microsoft ...</title>
+      <link>https://www.microsoft.com/ja-jp/customers/story/27801-sony-marketing-microsoft-365?via=curation</link>
+      <guid isPermaLink="true">https://www.microsoft.com/ja-jp/customers/story/27801-sony-marketing-microsoft-365?via=curation</guid>
+      <pubDate>Tue, 22 Dec 2026 18:09:52 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; 全社でのMicrosoft 365 Copilotの定着施策と月間利用率100%達成の事例がわかり、社内展開の計画策定に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: www.microsoft.com&lt;/p&gt;&lt;p&gt;... Copilot通信」で Microsoft Copilot の活用を後押ししました。全社 ... Microsoft 365. Microsoft Copilot Studio . 事例を読む. Gakken. 業界: 電気通信 ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️🪙 Copilotを30万人に配ったMicrosoftの情シスは何に困っていたのか（Inside Track）</title>
+      <link>https://qiita.com/katohiro_fi/items/d570f4efb449259adf97?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/katohiro_fi/items/d570f4efb449259adf97?via=curation</guid>
+      <pubDate>Tue, 22 Dec 2026 18:09:52 +0000</pubDate>
+      <category>DX業務自動化／トークン節約</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft社内のCopilot展開における7つの課題と対応策が分かり、大規模導入やガバナンス設計の場面で参考になります。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化・トークン節約 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;自社で Copilot を作っている Microsoft なら、社内への展開もスムーズなのかなーと思っていたのですが… Microsoft の社内 IT の公式ブログ「Inside Track」を1年分たどってみると、意外にも情シスならあるあるな困りごとがいくつもありました...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ Microsoft 365 Copilot コネクタのトラブル対応：表示・認証・同期・権限の切り分け</title>
+      <link>https://qiita.com/phamxuanquyen22/items/e754e5560584782a4b78?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/phamxuanquyen22/items/e754e5560584782a4b78?via=curation</guid>
+      <pubDate>Tue, 22 Dec 2026 18:09:52 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft 365 Copilotコネクタのトラブルシューティング手順やエラーコード別の確認事項がわかるため、社内ツールの保守運用時に役立ちます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;執筆している2026年12月22日時点の情報です。Microsoft 365 Copilot は更新が速い機能のため、最新情報は必ず公開情報（本記事末尾の参考リンク）もあわせてご確認ください。 商用テナント向けの解説です。公式資料をもとにした切り分け手順で、実際の障害や接...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ Copilot ChatとCoworkのコネクタは何が違う？対応範囲・接続・操作権限の確認</title>
+      <link>https://qiita.com/phamxuanquyen22/items/d067ec12e4bc43830260?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/phamxuanquyen22/items/d067ec12e4bc43830260?via=curation</guid>
+      <pubDate>Tue, 22 Dec 2026 18:09:52 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft 365 CopilotのChatとCoworkにおけるコネクタやプラグインの違い、権限設定の手順がわかり、組織で外部サービス連携を検証する場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;執筆している2026年12月22日時点の情報です。Microsoft 365 Copilot と Cowork は更新が速い機能のため、最新情報は必ず公開情報（本記事末尾の参考リンク）もあわせてご確認ください。 商用テナント向けの解説です。公開資料に基づいており、個別の接...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ Microsoft 365 Copilot コネクタの設定・管理：同期型とフェデレーション型の導入手順</title>
+      <link>https://qiita.com/phamxuanquyen22/items/bbdec9c7bc1bfc300e57?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/phamxuanquyen22/items/bbdec9c7bc1bfc300e57?via=curation</guid>
+      <pubDate>Tue, 22 Dec 2026 18:09:52 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft 365 Copilotコネクタの同期型とフェデレーション型の違いや管理センターでの設定手順がわかり、管理者が社内データを連携して運用する場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;執筆している2026年12月22日時点の情報です。Microsoft 365 Copilot は更新が速い機能のため、最新情報は必ず公開情報（本記事末尾の参考リンク）もあわせてご確認ください。 商用テナント向けの解説です。公開資料に基づいており、管理センターの設定や外部サ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ Microsoft 365 Copilot コネクタ実践ガイド：設定・管理、ChatとCoworkの違い、トラブル対応</title>
+      <link>https://qiita.com/phamxuanquyen22/items/fc70d817d9180e0cec34?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/phamxuanquyen22/items/fc70d817d9180e0cec34?via=curation</guid>
+      <pubDate>Tue, 22 Dec 2026 18:09:52 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft 365 Copilotのコネクタ設定や管理方法、ChatとCoworkの違いがわかり、商用テナントでの導入やトラブル対応の場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;執筆している2026年12月22日時点の情報です。Microsoft 365 Copilot と Cowork は更新が速い機能のため、最新情報は必ず公開情報（本記事末尾の参考リンク）もあわせてご確認ください。 組織アカウントで利用する商用テナント向けの解説です。Micr...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.22 10:57　新規12件、チェック12件、通過2件、リクエスト3回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-22T1057</link>
