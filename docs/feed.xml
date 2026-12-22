@@ -5,7 +5,31 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:09:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:57:34 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.22 10:57　新規12件、チェック12件、通過2件、リクエスト3回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-22T1057</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261222T015734Z</guid>
+      <pubDate>Tue, 22 Dec 2026 01:58:34 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：288件&lt;/p&gt;&lt;p&gt;新規件数：12件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 Microsoft 365 Copilotに自分好みの回答をしてもらうようにしてみた</title>
+      <link>https://blog.jbs.co.jp/entry/2026/12/22/104916?via=curation</link>
+      <guid isPermaLink="true">https://blog.jbs.co.jp/entry/2026/12/22/104916?via=curation</guid>
+      <pubDate>Tue, 22 Dec 2026 01:57:34 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft 365 Copilotの個人用設定画面から出力形式や構成を指定する手順がわかり、回答の品質を自分でコントロールしたい場合に役立ちます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用 ／ 情報元: blog.jbs.co.jp&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot（以下、Copilot）を使っていて、「もっと簡潔に説明してほしい」「もっとわかりやすく説明してほしい」と感じたことはありませんか？ 実はCopilotでは、「どのように回答してほしいのか」をあらかじめ設定しておくことで、毎回入力しなくても、その設定を自動で反映させることができます！ また、この設定は自分のCopilotだけに反映されるため、他のユーザーに影響することなく、自分好みの回答方法にカスタマイズできます。 今回は、Copilotの回答方法をカスタマイズする手順と、設定前後で回答がどのように変わるのかをご紹介します。 Copilotを自分好みに&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 議事録からToDoを出させたAIの回答を、Pythonで形式チェックして差し戻す</title>
+      <link>https://qiita.com/AiRaku/items/4d675673daae2c587ee3?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/AiRaku/items/4d675673daae2c587ee3?via=curation</guid>
+      <pubDate>Tue, 22 Dec 2026 01:57:34 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; AIの議事録から抽出したToDoのJSON形式をPythonでチェックし、エラー時に差し戻すスクリプトの手順が分かり、自動化システム構築に使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;ChatGPT・Claude・Copilotに議事録からToDoを抜き出させ、そのまま表やタスク管理ツールに流したい、という相談はよくあります。ただ、AIの回答は毎回同じ形で返ってくるとは限りません。担当者が抜けたり、期限が「来週金曜」になったりします。 この記事では、AI...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.22 03:09　新規11件、チェック11件、通過2件、リクエスト3回（再試行1回）</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-22T0309</link>

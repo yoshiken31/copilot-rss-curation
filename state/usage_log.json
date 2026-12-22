@@ -388,10 +388,10 @@
   },
   {
     "date": "2026-12-22",
-    "input": 11,
+    "input": 12,
     "accepted": 2,
     "calls": 3,
-    "retries": 1,
+    "retries": 0,
     "aborted": false
   }
 ]
