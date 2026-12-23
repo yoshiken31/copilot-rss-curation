@@ -5,7 +5,23 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:09:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:56:58 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.23 10:56　新規6件、チェック6件、通過1件、リクエスト2回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-23T1056</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261223T015658Z</guid>
+      <pubDate>Wed, 23 Dec 2026 01:57:58 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：294件&lt;/p&gt;&lt;p&gt;新規件数：6件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ Copilot に YAML を出力させて Power Apps のキャンバスアプリを作ってみた！</title>
+      <link>https://qiita.com/YurimyMiyu/items/bbbb832ee2e071aab754?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/YurimyMiyu/items/bbbb832ee2e071aab754?via=curation</guid>
+      <pubDate>Wed, 23 Dec 2026 01:56:58 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; CopilotにYAMLを出力させてPower Appsのキャンバスアプリを試作する手順と、エラー修正の方法がわかり、Power Appsの開発効率化を行う場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに ごきげんよう、百合宮桜（Miyu）です(*'▽') Copilot Chat でもプロンプト次第ではキャンバスアプリを試作できるってご存じですか？ キャンバスアプリは YAML というデータ記述言語で作られています。そのため Python や JavaScrip...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.23 03:09　新規15件、チェック15件、通過6件、リクエスト8回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-23T0309</link>
