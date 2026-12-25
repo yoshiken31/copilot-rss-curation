@@ -5,7 +5,63 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:57:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:57:14 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.25 10:57　新規18件、チェック18件、通過6件、リクエスト8回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-25T1057</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261225T015714Z</guid>
+      <pubDate>Fri, 25 Dec 2026 01:58:14 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：282件&lt;/p&gt;&lt;p&gt;新規件数：18件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>🪙📱 Copilot Studioのコスト上限を環境単位で設定してみた</title>
+      <link>https://qiita.com/Tatsuroh_Dohi/items/ecc76c256292bb382605?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Tatsuroh_Dohi/items/ecc76c256292bb382605?via=curation</guid>
+      <pubDate>Fri, 25 Dec 2026 01:57:14 +0000</pubDate>
+      <category>トークン節約／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft 365管理センターでCopilot Studioの環境単位のコスト上限を設定し、上限到達時にエージェントが停止する挙動を確認した手順がわかるため、コスト管理を行う場面で使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: トークン節約・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事は、2026年11月29日にLinkedInで公開した記事の転載です。内容は2026年11月22日時点の情報に基づきます。画面の表示は、その後一部変わっています。 Microsoft Copilotハーネスや、Coworkなどの便利な機能はCopilotクレ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ GitLabで実行したCoverityの解析結果をPower AutomateでTeamsへ投稿する</title>
+      <link>https://zenn.dev/nttdata_tech/articles/679ebed073534d?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/nttdata_tech/articles/679ebed073534d?via=curation</guid>
+      <pubDate>Fri, 25 Dec 2026 01:57:14 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; GitLabの静検解析結果をPower Automate経由でTeamsに通知する手順がわかり、開発プロセスの自動化場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;業務で、GitLab を使って Coverity の静的解析をスケジュール実行するパイプラインを構築する機会がありました。解析のたびに Coverity Connect を開き、検出内容を確認して修正の要否を判断するのは手間がかかります。そこで、通知を見て詳細確認が必要かを判断し、必要なときだけ Coverity Connect を開けば済むように、次の要件を満たす通知の仕組みを検討しました。 通知は Teams のプライベート チャネルに投稿する Impact が High の検出がなければ通知の確認だけで済ませ、あれば Coverity Connect で詳細を確認して修正の要否を判...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ Copilot社内ルールのひな形——ゼロから作る利用ガイドライン・FAQ・周知文（コピー可・2026年版）</title>
+      <link>https://qiita.com/Sidejob/items/995c4d203be18a7b9535?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Sidejob/items/995c4d203be18a7b9535?via=curation</guid>
+      <pubDate>Fri, 25 Dec 2026 01:57:14 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft 365 Copilotの利用ガイドライン、FAQ、社内周知文のひな形がわかるため、社内展開やルール策定の場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;結論（3行） Copilotの社内ルール作成で困っている展開担当者向けに、そのまま使えるひな形を公開する。禁止事項・FAQ・社内周知文の例文セットで、自社の情報に書き換えるだけで使える。 なぜ社内ルールが必要か Copilotを展開してから「個人情報を入力してはいけな...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝⚙️ Copilotで誰でも快適レビュー生活！「ここ」をクリックして指摘できる専用HTMLのススメ</title>
+      <link>https://qiita.com/yuyanz/items/cdcf7fa8460769b77e4c?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/yuyanz/items/cdcf7fa8460769b77e4c?via=curation</guid>
+      <pubDate>Fri, 25 Dec 2026 01:57:14 +0000</pubDate>
+      <category>MDファイル運用／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft 365 Copilotを活用し、資料をレビューしやすい専用HTMLに変換してコメントを付与するプロンプト設計手法がわかり、ドキュメント確認作業の効率化に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに 「これ、レビューお願いします」 と、Teamsで資料が送られてきます。 Excelの見積書だったり、PowerPointの提案資料だったり、Wordの設計書だったり。 みなさん、レビューした結果ってどうやって返してますか？？ 資料全体に対して「そもそも今回の目的...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 自作 Azure Functions を APIM 経由でカスタムコネクタ化し、Copilot Studio のツールにする</title>
+      <link>https://qiita.com/kaneoka_nr/items/69c45ff60a17f17e86c3?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/kaneoka_nr/items/69c45ff60a17f17e86c3?via=curation</guid>
+      <pubDate>Fri, 25 Dec 2026 01:57:14 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Azure FunctionsをAPIM経由でカスタムコネクタ化しCopilot Studioのツールにする手順と設定例が分かり、Copilot Studio連携を構築する場面で使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;【Copilot Studio × APIM 実践入門 全3回】シリーズ 第1回（本記事）： 自作 Azure Functions を APIM 経由でカスタムコネクタ化し、Copilot Studio のツールにする 第2回（公開予定）： 外部 API（GitHu...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ Copilot社内展開で失敗する5つのパターンと対策——担当者が最初に読む進め方の型（2026年版）</title>
+      <link>https://qiita.com/Sidejob/items/fe2c0fcb0d2cce6b726d?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Sidejob/items/fe2c0fcb0d2cce6b726d?via=curation</guid>
+      <pubDate>Fri, 25 Dec 2026 01:57:14 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; 失敗パターン5選と対策、KPI設定の具体例が分かり、社内展開や定着化を進める場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;結論（3行） Copilotの社内展開が「誰も使わない」で終わる会社に共通する失敗パターンは5つ。展開担当者になった日から読んでほしい、実際に200名以上に展開した現場で確認したことをまとめた。 失敗パターン1：「使いたい人が使えばいい」設計のまま始める Copilot...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.24 10:57　新規6件、チェック6件、通過0件、リクエスト1回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-24T1057</link>
