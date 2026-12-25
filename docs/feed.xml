@@ -5,7 +5,63 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 01:57:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:08:59 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.26 03:08　新規14件、チェック14件、通過6件、リクエスト8回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-26T0308</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261225T180859Z</guid>
+      <pubDate>Fri, 25 Dec 2026 18:09:59 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：286件&lt;/p&gt;&lt;p&gt;新規件数：14件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ トプコン、経営管理業務に自動化とAIエージェントを組み合わせた仕組みを約2ヶ月で構築</title>
+      <link>https://iotnews.jp/ai/277247?via=curation</link>
+      <guid isPermaLink="true">https://iotnews.jp/ai/277247?via=curation</guid>
+      <pubDate>Fri, 25 Dec 2026 18:08:59 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Power AutomateによるExcel自動生成とCopilot StudioによるTeams問い合わせボットの役割分担手法がわかり、経営管理業務の効率化に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: iotnews.jp&lt;/p&gt;&lt;p&gt;同プロジェクトでは、Power Automateによる自動化とMicrosoft Copilot Studio によるAIエージェントの役割を切り分けている。 まず、管理ツールのデータを ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ トプコンの経営管理業務向けAIエージェント、Beyontが約2ヶ月でMVP構築 - Dellows News</title>
+      <link>https://news.dellows.jp/1855337?via=curation</link>
+      <guid isPermaLink="true">https://news.dellows.jp/1855337?via=curation</guid>
+      <pubDate>Fri, 25 Dec 2026 18:08:59 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Power AutomateによるExcelファイルの自動生成とTeamsでのCopilot Studio活用事例であり、経営管理業務の自動化を進める際に参考になります。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: news.dellows.jp&lt;/p&gt;&lt;p&gt;株式会社Beyontは、株式会社トプコンの経営管理業務向けに、Power AutomateによるExcelファイルの自動生成と、Microsoft Copilot Studio を使った問い合わせ ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>🪙📱 Copilot Cowork 1ヶ月1万クレジット生活（クレジット節約 と 品質の差異）</title>
+      <link>https://qiita.com/katohiro_fi/items/142d09f75792e310c978?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/katohiro_fi/items/142d09f75792e310c978?via=curation</guid>
+      <pubDate>Fri, 25 Dec 2026 18:08:59 +0000</pubDate>
+      <category>トークン節約／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot CoworkとM365定額Copilotのクレジット消費量と品質の比較結果がわかり、コスト管理や運用方法を検討する場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: トークン節約・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;サマリー Copilot Cowork は便利ですが、使った分だけクレジットがかかります。 そこで、昔のテレビ番組の「1ヶ月1万円生活」にならって、クレジットを節約しながら 1か月1万クレジットで暮らせるのか を測ってみました。 例えば、PowerPoint のファイル作...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ 巨大Excelの計算を、内容はそのままでCopilotに速くしてもらった話</title>
+      <link>https://qiita.com/Kazeneko/items/32d10921e740bf8bfd9f?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Kazeneko/items/32d10921e740bf8bfd9f?via=curation</guid>
+      <pubDate>Fri, 25 Dec 2026 18:08:59 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot in Excelで重いブックの計算を最適化するプロンプトのコツと確認手順が分かり、業務効率化に活用できます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに 入力のたびに待ち、行を切ったり挿したりするたびに固まる。巨大な既存 Excel を日常で触っていると、この待ち時間が目立たないながらも積み重なります。 私は表示される内容はそのままにして、計算だけ速くしてほしい、と Copilot in Excel に頼みました...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ AIが「あなたのログイン」で動く！Copilot Cowork が Edge を操作できる理由と導入のコツ</title>
+      <link>https://zenn.dev/softbank/articles/ec43914076684c?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/softbank/articles/ec43914076684c?via=curation</guid>
+      <pubDate>Fri, 25 Dec 2026 18:08:59 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot CoworkによるEdgeブラウザ操作の仕組みと管理者向けの導入ポイントがわかり、Microsoft 365 Copilotの導入検討時に活用できます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;こんにちは、クラウドエンジニアの須藤です。 前回の記事（【未来感】EdgeブラウザをAIが直接動かす！Copilot Coworkの自動入力が凄すぎた）では、Copilot Cowork の Edge ブラウザ操作について、「どんなことができるのか」と「実際の業務を想定して試してみた結果」をご紹介しました。補助金の一次審査というシナリオで、Microsoft Forms への入力から上長への報告メールまでを、Copilot Cowork が1つのお願いで Edge ブラウザを利用して業務を進めてくれる様子に、正直驚きました。 前回の記事の最後に、「Copilot Cowork がブラウザ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 Copilot Studioのタスクエージェントを使ってみた</title>
+      <link>https://qiita.com/Tatsuroh_Dohi/items/35b48d53d3e6fb1fc21f?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Tatsuroh_Dohi/items/35b48d53d3e6fb1fc21f?via=curation</guid>
+      <pubDate>Fri, 25 Dec 2026 18:08:59 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot Studioのタスクエージェントの設定手順やクレジット消費の実測値がわかるため、エージェントを構築する場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事は、2026年12月20日にLinkedInで公開した記事の転載です。内容は2026年12月15日時点の情報に基づきます。 2026年11月、Copilot StudioのMicrosoft Copilotハーネスで「タスクエージェント」が使えるようになりま...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.25 10:57　新規18件、チェック18件、通過6件、リクエスト8回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-25T1057</link>
