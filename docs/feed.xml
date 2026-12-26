@@ -5,7 +5,39 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 01:56:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 18:09:04 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.27 03:09　新規5件、チェック5件、通過3件、リクエスト4回（再試行1回）</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-27T0309</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261226T180904Z</guid>
+      <pubDate>Sat, 26 Dec 2026 18:10:04 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：1回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：295件&lt;/p&gt;&lt;p&gt;新規件数：5件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ Copilotのエージェント共有制限は既存分に効かない 閲覧権限の見直し方 | Reinforz Insight</title>
+      <link>https://reinforz.co.jp/bizmedia/100135?via=curation</link>
+      <guid isPermaLink="true">https://reinforz.co.jp/bizmedia/100135?via=curation</guid>
+      <pubDate>Sat, 26 Dec 2026 18:09:04 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; SharePointの過剰共有の点検手法とAgent Builder・Copilot Studioの共有制限の違いがわかり、社内AIエージェントの閲覧権限を見直す場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: reinforz.co.jp&lt;/p&gt;&lt;p&gt;社内AIエージェントの共有で閲覧権限がどこまで広がるかを整理します。SharePointの過剰共有の点検、Agent Builderと Copilot Studio の共有制限、既存分に ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ Copilot Studio のライセンスを 3 つの役割に分けて理解する：作成者のグループと環境のロールを出し入れして試してみた</title>
+      <link>https://qiita.com/tadanok/items/fa22086d434b889bc49c?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/tadanok/items/fa22086d434b889bc49c?via=curation</guid>
+      <pubDate>Sat, 26 Dec 2026 18:09:04 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot Studioのライセンスと権限の検証結果と、グループ追加から反映まで約37分かかる点などがわかり、環境構築や管理者向けの設定時に役立ちます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事は、2026 年 12 月時点の情報です。 画面の名前やライセンスの条件は変わりやすいので、使う前に末尾の「出典」のページで確かめてください。 はじめに 「Copilot Studio を使うには、どのライセンスが要りますか？」 この質問には、ひとことでは...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>🪙⚙️ Copilotクレジットの消費をPower Automateで毎日記録してPower BIで見える化する</title>
+      <link>https://qiita.com/DaddyDaddy/items/427812264b8d718a9c93?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/DaddyDaddy/items/427812264b8d718a9c93?via=curation</guid>
+      <pubDate>Sat, 26 Dec 2026 18:09:04 +0000</pubDate>
+      <category>トークン節約／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft Graph APIとPower Automateを用いてCopilotクレジットの消費量を毎日自動記録し、Power BIで可視化する具体的な手順がわかるため、コスト管理を自動化したい場面で役立ちます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: トークン節約・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに 前回の記事で、Work IQ APIを使ってCopilotクレジットを実際に消費できるところまで確認しました。 消費したのは8クレジット、コストは $0.08 でした。管理センターの「Copilot → コスト管理」画面でも確認できます。 ただ、管理画面で...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.26 10:56　新規4件、チェック4件、通過1件、リクエスト4回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-26T1056</link>
