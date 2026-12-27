@@ -428,10 +428,10 @@
   },
   {
     "date": "2026-12-27",
-    "input": 5,
-    "accepted": 3,
-    "calls": 4,
-    "retries": 1,
+    "input": 0,
+    "accepted": 0,
+    "calls": 0,
+    "retries": 0,
     "aborted": false
   }
 ]
