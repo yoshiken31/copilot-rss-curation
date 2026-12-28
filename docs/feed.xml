@@ -5,7 +5,23 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 18:09:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:57:38 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.28 10:57　新規7件、チェック7件、通過1件、リクエスト3回（再試行1回）</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-28T1057</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261228T015738Z</guid>
+      <pubDate>Mon, 28 Dec 2026 01:58:38 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：1回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：293件&lt;/p&gt;&lt;p&gt;新規件数：7件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 Copilot Studioのメモリを使ってみた</title>
+      <link>https://qiita.com/Tatsuroh_Dohi/items/1efab7f369e9da5849c1?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Tatsuroh_Dohi/items/1efab7f369e9da5849c1?via=curation</guid>
+      <pubDate>Mon, 28 Dec 2026 01:57:38 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot Studioのエージェントのメモリ機能の設定手順や保存・削除の挙動がわかり、チャットボットのカスタマイズや運用設計を行う場面で使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事は、2026年12月13日にLinkedInで公開した記事の転載です。内容は2026年12月13日時点の情報に基づきます。 「作成」タブの「メモリ」の表示は、その後変わっています。2026年12月28日時点の検証環境では、「メモリ」の行を選ぶと「メモリ」の画面...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.28 03:09　新規2件、チェック2件、通過1件、リクエスト2回</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-28T0309</link>
