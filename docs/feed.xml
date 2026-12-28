@@ -5,7 +5,39 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 01:57:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 18:09:26 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.29 03:09　新規11件、チェック11件、通過3件、リクエスト5回（再試行2回）</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-29T0309</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261228T180926Z</guid>
+      <pubDate>Mon, 28 Dec 2026 18:10:26 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：2回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：289件&lt;/p&gt;&lt;p&gt;新規件数：11件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ 九州電力、1.6万人が使うM365管理を自動化 作業時間を75％削減した手法は？ - ITmedia</title>
+      <link>https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html?via=curation</link>
+      <guid isPermaLink="true">https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html?via=curation</guid>
+      <pubDate>Mon, 28 Dec 2026 18:09:26 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; 九州電力がM365管理を自動化し作業時間を75%削減した事例であり、大規模組織でのガバナンス統制や管理効率化の場面で参考になる。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: www.itmedia.co.jp&lt;/p&gt;&lt;p&gt;九州電力、1.6万人が使う M365 管理を自動化 作業時間を75％削減した手法は？：ITニュースピックアップ. Microsoft 365の利用拡大に伴い、申請や台帳管理の負荷 ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ Power Platformの個人用パイプラインを構築する｜ソリューションの展開手順と注意点</title>
+      <link>https://qiita.com/ChisatoMatsunami/items/683f62abb423ca2cb884?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/ChisatoMatsunami/items/683f62abb423ca2cb884?via=curation</guid>
+      <pubDate>Mon, 28 Dec 2026 18:09:26 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Power Platformの個人用パイプラインを活用した環境間のソリューション展開手順と、アクティブレイヤー等の注意点がわかり、業務効率化や展開管理に活用できる。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに Power Automateで作成したクラウドフローを別の環境に移行する方法の一つに、ソリューションのエクスポート／インポートがあります。 フローをソリューションに追加してエクスポートし、そのファイルを移行先の環境にインポートすることで、環境間で移行できます。 ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ SharePoint の Copilot で複数リストをまたいだダッシュボードが作れるか試してみた</title>
+      <link>https://qiita.com/Takashi_Masumori/items/b77b584b6494fa056356?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Takashi_Masumori/items/b77b584b6494fa056356?via=curation</guid>
+      <pubDate>Mon, 28 Dec 2026 18:09:26 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; SharePointのCopilotで複数リストをまたいだダッシュボードやHTMLページを作成する具体的な手順と検証結果がわかり、M365を活用した社内データの可視化や業務改善の場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに SharePoint の Copilot では、チャットで依頼するだけで、リストの中身をグラフや数字で見せる画面を作れるようになってきました。作り方は大きく2つあります。 ダッシュボード ビュー：リストのビューの1つとして作る HTML ページ：サイトのペ...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.28 10:57　新規7件、チェック7件、通過1件、リクエスト3回（再試行1回）</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-28T1057</link>
