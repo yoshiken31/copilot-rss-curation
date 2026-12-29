@@ -444,10 +444,10 @@
   },
   {
     "date": "2026-12-29",
-    "input": 11,
-    "accepted": 3,
-    "calls": 5,
-    "retries": 2,
+    "input": 1,
+    "accepted": 0,
+    "calls": 1,
+    "retries": 1,
     "aborted": false
   }
 ]
