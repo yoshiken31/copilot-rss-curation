@@ -5,7 +5,23 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:57:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:09:09 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.31 03:09　新規9件、チェック9件、通過1件、リクエスト2回</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-31T0309</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261230T180909Z</guid>
+      <pubDate>Wed, 30 Dec 2026 18:10:09 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：291件&lt;/p&gt;&lt;p&gt;新規件数：9件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ 社内資料をCopilotに貼る前に確認する2点：200人展開で出た判断基準（2026年）</title>
+      <link>https://qiita.com/Sidejob/items/0e380fe6badf65e28f6f?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Sidejob/items/0e380fe6badf65e28f6f?via=curation</guid>
+      <pubDate>Wed, 30 Dec 2026 18:09:09 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft 365 Copilot展開時のデータ処理ポリシーと社内情報の分類基準がわかり、セキュリティガイドライン策定や利用ルールの整備場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;「Copilotに社内の企画書を貼っていいですか？」と聞かれた日がある。200人以上への展開を進めてきた中で、同じ質問は何十回も受けた。最初は即答できなかった。技術的には貼れる。でも「貼っていい」と言い切るには、2つのことを確認してからでないといけない。 対象読者 社内...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.30 10:57　新規4件、チェック4件、通過2件、リクエスト3回（再試行1回）</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-30T1057</link>
