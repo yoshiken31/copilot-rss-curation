@@ -465,5 +465,13 @@
     "calls": 1,
     "retries": 2,
     "aborted": false
+  },
+  {
+    "date": "2027-01-01",
+    "input": 9,
+    "accepted": 3,
+    "calls": 6,
+    "retries": 1,
+    "aborted": false
   }
 ]

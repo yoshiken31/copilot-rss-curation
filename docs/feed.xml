@@ -5,7 +5,39 @@
     <link>https://yoshiken31.github.io/copilot-rss-curation/</link>
     <description>InoreaderのCopilot関連記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 01:57:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:09:39 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2027.01.01 03:09　新規9件、チェック9件、通過3件、リクエスト6回（再試行1回）</title>
+      <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2027-01-01T0309</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/copilot-rss-curation/#report-20261231T180939Z</guid>
+      <pubDate>Thu, 31 Dec 2026 18:10:39 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：1回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：291件&lt;/p&gt;&lt;p&gt;新規件数：9件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️🪙 【Copilot in Excel】まきのさんの記事に刺激されて、3つの組み込みスキルを試してみた！</title>
+      <link>https://qiita.com/junko105106/items/0a534bf2d2befa0317b7?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/junko105106/items/0a534bf2d2befa0317b7?via=curation</guid>
+      <pubDate>Thu, 31 Dec 2026 18:09:39 +0000</pubDate>
+      <category>DX業務自動化／トークン節約</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Copilot in Excelの3つの組み込みスキルを使ったデータ結合や前年比較の具体的な手順がわかり、データ分析業務で活用できます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化・トークン節約 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに 2026年の大晦日、Qiitaを読んでいたら気になる記事を発見しました！ まきのさんのこちらの記事です。 【Copilot in Excel】3つの組み込みスキルを活用！Power Queryによるデータ結合から差異分析、インタラクティブダッシュボード作成まで]...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️📱 Museに任せてPower Apps Code Appsをデプロイしてみた</title>
+      <link>https://qiita.com/DaddyDaddy/items/3604e77902c941a6eec0?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/DaddyDaddy/items/3604e77902c941a6eec0?via=curation</guid>
+      <pubDate>Thu, 31 Dec 2026 18:09:39 +0000</pubDate>
+      <category>DX業務自動化／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; AIエージェントにPower Apps Code Appsのデプロイを任せた手順と、環境設定での反映待ちやプラグイン不足といった注意点がわかり、Power Platformの開発効率化を進める場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;Power AppsのCode AppはGitHub Copilotでの開発が紹介されることが多いけれど、Museでもいけるんじゃ？ と試してみました。 はじめに Power AppsのCode Appsは、ReactやTypeScriptで書いたWebアプリをPower...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝⚙️ 設計書レビューのチェックリストを「育てる」：AIの指摘の採択率と、指摘の分類で回す仕組み</title>
+      <link>https://zenn.dev/shoyomayabot/articles/review-checklist-that-grows?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/shoyomayabot/articles/review-checklist-that-grows?via=curation</guid>
+      <pubDate>Thu, 31 Dec 2026 18:09:39 +0000</pubDate>
+      <category>MDファイル運用／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeを用いた設計書レビューのチェックリスト運用やAI指摘の採択率管理の手順がわかり、品質管理プロセスの自動化や改善場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;設計書のレビューにチェックリストを使っているチームは多いと思います。でも、チェックリストは作ったときがいちばん新しく、あとは古くなる一方です。誰も消さない観点が増え、本当に効く観点は埋もれていきます。 そこに AI のレビューを足すと、問題がもう 1 つ増えます。AI がチェックリストの観点を、当てはまらない場面にも当てはめて指摘するおそれがあります。 誤指摘が多いと、人は結果を読まなくなります。 そこで、Claude Code と一緒に 2 つのツールを作りました。 office-review：設計書を、種別ごとのチェックリストと 5 つのロールの視点で Copilot にレビューさせ...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.31 10:57　新規3件、チェック3件、通過0件、リクエスト1回（再試行2回）</title>
       <link>https://yoshiken31.github.io/copilot-rss-curation/?run=2026-12-31T1057</link>
@@ -2421,14 +2453,6 @@
       <pubDate>Sun, 01 Nov 2026 23:43:27 +0000</pubDate>
       <category>完了報告</category>
       <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>⚙️ Microsoft 365 CoworkからOracle Autonomous AI Databaseを参照させる</title>
-      <link>https://qiita.com/ymaejima/items/4c15fe3e460c69a02a8b</link>
-      <guid isPermaLink="true">https://qiita.com/ymaejima/items/4c15fe3e460c69a02a8b</guid>
-      <pubDate>Sun, 01 Nov 2026 11:52:52 +0000</pubDate>
-      <category>DX業務自動化</category>
-      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Microsoft 365からOracleデータベースのデータを参照させる手順と設定例がわかるため、システム連携を検討する場面で役立ちます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;Oracle Autonomous DatabaseのデータをMicrosoft 365 Copilot Coworkから参照する ― Select AI AgentとMCPの連携 1. 目的 Microsoft 365 Copilot Coworkから、Oracle ...&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
